@@ -1,0 +1,9 @@
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <g id="icon/其他/3" stroke="none" fill="none">
+        
+        <path d="M41,6 C42.6568542,6 44,7.34314575 44,9 L44,39 C44,40.6568542 42.6568542,42 41,42 L7,42 C5.34314575,42 4,40.6568542 4,39 L4,9 C4,7.34314575 5.34314575,6 7,6 L41,6 Z M41,9 L7,9 L7,39 L41,39 L41,9 Z" id="矩形" fill="#313233" fill-rule="nonzero"></path>
+        <polygon id="路径-20" fill="#313233" fill-rule="nonzero" points="30.9852297 19.0444404 33.10655 21.1657607 24.7312009 29.5411098 20.505 25.315 14.6180756 31.2018454 12.4967553 29.0805251 20.5050061 21.0722743 24.731 25.298"></polygon>
+        <polygon id="矩形" fill="#313233" fill-rule="evenodd" points="27 16 36 16 36 25"></polygon>
+    </g>
+</svg>

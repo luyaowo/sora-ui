@@ -1,0 +1,17 @@
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <g id="icon/角度" stroke="none" fill="none">
+        <g id="编组" stroke-width="1" fill-rule="evenodd" transform="translate(4, 4)" stroke="#2623F9">
+            <rect id="矩形" stroke-width="0.2" x="2.1" y="2.1" width="35.8" height="35.8"></rect>
+            <rect id="矩形" stroke-width="0.2" x="4.1" y="0.1" width="31.8" height="39.8"></rect>
+            <rect id="矩形" stroke-width="0.2" x="0.1" y="4.1" width="39.8" height="31.8"></rect>
+            <circle id="椭圆形" stroke-width="0.2" cx="20" cy="20" r="19.9"></circle>
+        </g>
+        <path d="M24,4 C35.045695,4 44,12.954305 44,24 C44,35.045695 35.045695,44 24,44 C12.954305,44 4,35.045695 4,24 C4,12.954305 12.954305,4 24,4 Z M24,5 C13.5065898,5 5,13.5065898 5,24 C5,34.4934102 13.5065898,43 24,43 C34.4934102,43 43,34.4934102 43,24 C43,13.5065898 34.4934102,5 24,5 Z" id="椭圆形" fill="#292F38" fill-rule="nonzero"></path>
+        <polygon id="路径-17" fill="#292F38" fill-rule="nonzero" points="44 23.5 44 24.5 4 24.5 4 23.5"></polygon>
+        <polygon id="路径" fill="#292F38" fill-rule="nonzero" points="41.1853901 14.6250664 41.6417067 15.5148839 24.2281583 24.4449087 23.7718417 23.5550913"></polygon>
+        <polygon id="路径备份" fill="#292F38" fill-rule="nonzero" points="24.3646126 23.6214698 25.228086 24.1258642 14.9317367 41.7521972 14.0682633 41.2478028"></polygon>
+        <rect id="矩形备份" fill="#292F38" fill-rule="evenodd" x="24" y="4.5" width="1" height="20"></rect>
+        <polygon id="路径-18" fill="#292F38" fill-rule="nonzero" transform="translate(17.1562, 16.999) scale(-1, 1) translate(-17.1562, -16.999)" points="24.040014 9.8950968 24.7219715 10.6266006 10.2722312 24.1029109 9.59039608 23.371405"></polygon>
+    </g>
+</svg>

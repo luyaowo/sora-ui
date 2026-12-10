@@ -1,0 +1,47 @@
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#D8EAFF" offset="0%"></stop>
+            <stop stop-color="#B0D0FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="50%" x2="2.02414773%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#DDEBFF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#EEEEEE" offset="0%"></stop>
+            <stop stop-color="#D5E7FF" offset="0%"></stop>
+            <stop stop-color="#B5D3FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#EEEEEE" offset="0%"></stop>
+            <stop stop-color="#D5E7FF" offset="0%"></stop>
+            <stop stop-color="#B5D3FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Default/暂无收入" stroke="none" fill="none" fill-rule="evenodd">
+        <g id="编组-13" stroke-width="1" transform="translate(52, 50)">
+            <g id="编组-12">
+                <g id="编组-11备份" transform="translate(34, 34.7184) rotate(3) translate(-34, -34.7184)translate(17, 14.7184)" fill="#C5DCFF">
+                    <rect id="矩形" x="6.48041182e-13" y="-5.83699088e-13" width="34" height="40" rx="8"></rect>
+                </g>
+                <g id="编组-11备份" transform="translate(51, 26.7184) rotate(3) translate(-51, -26.7184)translate(34, 6.7184)">
+                    <rect id="矩形" fill="#8DBBFF" x="0" y="0" width="34" height="40" rx="6"></rect>
+                    <circle id="椭圆形" fill="#FFFFFF" cx="30" cy="4" r="2"></circle>
+                </g>
+                <g id="编组-11" transform="translate(67.125, 23.7519) rotate(15) translate(-67.125, -23.7519)translate(49.9956, 3.7519)">
+                    <rect id="矩形" fill="#B4D2FF" x="6.67760611e-13" y="5.63728246e-13" width="34" height="40" rx="6"></rect>
+                    <circle id="椭圆形" fill="#FFFFFF" cx="29.2928932" cy="5.22474487" r="2"></circle>
+                    <rect id="矩形" fill="#FFFFFF" x="0.258819045" y="8.96592583" width="34" height="1"></rect>
+                </g>
+                <path d="M19.2,22.7184403 L76.8,22.7184403 C83.5206301,22.7184403 86.8809451,22.7184403 89.447886,24.026362 C91.7058311,25.1768425 93.5415978,27.0126092 94.6920783,29.2705543 C96,31.8374952 96,35.1978102 96,41.9184403 L96,75.5184403 C96,82.2390704 96,85.5993854 94.6920783,88.1663263 C93.5415978,90.4242714 91.7058311,92.2600381 89.447886,93.4105186 C86.8809451,94.7184403 83.5206301,94.7184403 76.8,94.7184403 L19.2,94.7184403 C12.4793699,94.7184403 9.11905489,94.7184403 6.552114,93.4105186 C4.29416889,92.2600381 2.45840221,90.4242714 1.30792171,88.1663263 C0,85.5993854 0,82.2390704 0,75.5184403 L0,41.9184403 C0,35.1978102 0,31.8374952 1.30792171,29.2705543 C2.45840221,27.0126092 4.29416889,25.1768425 6.552114,24.026362 C9.11905489,22.7184403 12.4793699,22.7184403 19.2,22.7184403 Z" id="矩形" fill="url(#linearGradient-1)"></path>
+                <path d="M45,37.7184403 L96,37.7184403 L96,65.7184403 L45,65.7184403 C40.581722,65.7184403 37,62.1367183 37,57.7184403 L37,45.7184403 C37,41.3001623 40.581722,37.7184403 45,37.7184403 Z" id="矩形" fill="url(#linearGradient-2)"></path>
+                <circle id="椭圆形" fill="#B4D2FF" cx="51" cy="51.7184403" r="6"></circle>
+            </g>
+        </g>
+        <ellipse id="椭圆形" fill="#ECF5FF" cx="100" cy="163" rx="28" ry="5"></ellipse>
+        <polygon id="星形" fill="url(#linearGradient-3)" transform="translate(159.5648, 54.4053) rotate(-315) translate(-159.5648, -54.4053)" points="159.581229 59.0914658 152.960762 61.0092974 154.878593 54.3888297 152.914255 47.7547405 159.548344 49.7190788 166.168812 47.8012472 164.25098 54.4217149 166.215319 61.0558041"></polygon>
+        <polygon id="星形备份" fill="url(#linearGradient-4)" points="37.903034 152.581373 34 150.443811 37.903034 148.306249 40.0376742 144.397873 42.1723144 148.306249 46.0753485 150.443811 42.1723144 152.581373 40.0376742 156.489749"></polygon>
+    </g>
+</svg>

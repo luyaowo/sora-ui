@@ -1,0 +1,66 @@
+<svg width="132px" height="132px" viewBox="0 0 132 132" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <defs>
+        <circle id="path-1" cx="38.5" cy="38.5" r="38.5"></circle>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#21C7AD" offset="0%"></stop>
+            <stop stop-color="#45E5D6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#21C7AD" offset="0%"></stop>
+            <stop stop-color="#45E5D6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="38.4829068%" y1="30.7350528%" x2="60.8916985%" y2="76.9950124%" id="linearGradient-5">
+            <stop stop-color="#1FCCAA" offset="0%"></stop>
+            <stop stop-color="#27BFB4" offset="100%"></stop>
+        </linearGradient>
+        <path d="M39.9229314,42.9881949 C39.7608,43.4231156 39.6721796,43.8938442 39.6721796,44.3852711 L39.6721796,51.3852711 C39.6721796,53.5944101 41.4630406,55.3852711 43.6721796,55.3852711 C45.8813186,55.3852711 47.6721796,53.5944101 47.6721796,51.3852711 L47.6721796,44.3852711 C47.6721796,43.9933796 47.6158226,43.614651 47.5107712,43.2567477 C51.5230858,44.8969223 54.3503828,48.8396056 54.3503828,53.4426394 C54.3503828,57.9764116 51.6075301,61.8695562 47.6906811,63.5532169 L46.6503828,86.4426394 L40.0503828,86.4426394 L39.0100845,63.5532169 C35.0932355,61.8695562 32.3503828,57.9764116 32.3503828,53.4426394 C32.3503828,48.6211059 35.4524663,44.5241028 39.7696864,43.038577 Z" id="path-6"></path>
+        <filter x="-75.4%" y="-26.7%" width="267.4%" height="184.8%" filterUnits="objectBoundingBox" id="filter-7">
+            <feOffset dx="1.83012702" dy="6.83012702" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.0246766927   0 0 0 0 0.431102808   0 0 0 0 0.305716028  0 0 0 0.2 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <filter x="-46.2%" y="-11.9%" width="209.1%" height="155.2%" filterUnits="objectBoundingBox" id="filter-8">
+            <feGaussianBlur stdDeviation="1" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="-1" dy="-2" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 0.342001748 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="组件" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="小插画-illustration" transform="translate(-123, -2429)">
+            <g id="编组-15" transform="translate(8, 2409)">
+                <g id="编组-10" transform="translate(115, 20)">
+                    <rect id="矩形" x="0" y="0" width="132" height="132"></rect>
+                    <g id="编组-9" transform="translate(2, 13)">
+                        <path d="M27.4469503,48.9267129 C27.4469503,48.9267129 7.46280912,60.0042866 9.20039152,69.3452497 C10.3208795,74.8514812 18.6754633,72.5842666 21.3003012,75.9262945 C23.9261108,79.2673506 11.5142526,89.4119941 17.9592451,96.4527013 C24.4032657,103.49438 37.4118104,95.0212366 40.3952433,93.4692684 C43.379648,91.9182721 51.4941966,85.4732796 53.8809429,86.9057161 C56.2676892,88.3381526 50.0617601,97.1689196 50.3008235,99.9142609 C50.5398868,102.659602 54.617569,111.018073 78.2527712,103.383595 C101.889917,95.7500883 125.525119,76.0769238 122.882789,70.2052947 C120.239487,64.3326938 92.9347594,71.5259739 88.3828377,71.6727161 C83.8318879,71.82043 105.706184,56.257989 109.96365,52.7352059 C114.221116,49.211451 117.304644,47.1560893 116.276477,44.3670169 C115.249282,41.5779444 69.4453276,38.0541895 57.8468679,40.1095513 C46.24938,42.164913 41.9919144,38.7879002 43.1668233,36.8802524 C44.3407604,34.9716328 50.947072,23.5199153 46.9840625,23.5199153 C43.0191093,23.5199153 27.0174137,31.8881043 23.6413728,39.6693248 C20.26436,47.4495735 21.8794953,47.7440296 23.7881149,47.4495735 C25.6967345,47.1560893 32.1563039,43.7800483 32.4497882,44.8072433 C32.7432725,45.83541 27.4469503,48.9267129 27.4469503,48.9267129" id="Fill-1" fill="#DBFFF8"></path>
+                        <g id="矩形" transform="translate(25.786, 23.5208)">
+                            <mask id="mask-2" fill="white">
+                                <use xlink:href="#path-1"></use>
+                            </mask>
+                            <use id="蒙版" fill="#88E6C9" xlink:href="#path-1"></use>
+                            <path d="M26.813994,22.4791847 L47.613994,22.4791847 C50.974309,22.4791847 52.6544665,22.4791847 53.937937,23.1331456 C55.0669095,23.7083858 55.9847928,24.6262692 56.5600331,25.7552417 C57.213994,27.0387122 57.213994,28.7188697 57.213994,32.0791847 L57.213994,68.8791847 C57.213994,72.2394998 57.213994,73.9196573 56.5600331,75.2031277 C55.9847928,76.3321003 55.0669095,77.2499836 53.937937,77.8252239 C52.6544665,78.4791847 50.974309,78.4791847 47.613994,78.4791847 L26.813994,78.4791847 C23.4536789,78.4791847 21.7735214,78.4791847 20.490051,77.8252239 C19.3610784,77.2499836 18.4431951,76.3321003 17.8679548,75.2031277 C17.213994,73.9196573 17.213994,72.2394998 17.213994,68.8791847 L17.213994,32.0791847 C17.213994,28.7188697 17.213994,27.0387122 17.8679548,25.7552417 C18.4431951,24.6262692 19.3610784,23.7083858 20.490051,23.1331456 C21.7735214,22.4791847 23.4536789,22.4791847 26.813994,22.4791847 Z" fill="#FFFFFF" mask="url(#mask-2)"></path>
+                            <rect fill="url(#linearGradient-3)" mask="url(#mask-2)" x="28.213994" y="26.4791847" width="13" height="2" rx="1"></rect>
+                            <circle id="椭圆形" fill="url(#linearGradient-4)" mask="url(#mask-2)" cx="44.213994" cy="27.4791847" r="1"></circle>
+                            <rect fill="#E1FDF4" mask="url(#mask-2)" x="22.213994" y="31.4791847" width="30" height="38" rx="3"></rect>
+                            <g id="形状结合" mask="url(#mask-2)" transform="translate(43.3504, 64.7154) rotate(-30) translate(-43.3504, -64.7154)">
+                                <use fill="black" fill-opacity="1" filter="url(#filter-7)" xlink:href="#path-6"></use>
+                                <use fill="url(#linearGradient-5)" fill-rule="evenodd" xlink:href="#path-6"></use>
+                                <use fill="black" fill-opacity="1" filter="url(#filter-8)" xlink:href="#path-6"></use>
+                            </g>
+                        </g>
+                        <g id="编组">
+                            <rect id="矩形" fill="#B6EEE7" transform="translate(40.6108, 14.6409) rotate(-32) translate(-40.6108, -14.6409)" x="39.1108042" y="10.1409355" width="3" height="9" rx="1.5"></rect>
+                            <rect id="矩形备份-2" fill="#B6EEE7" transform="translate(122.3201, 49.7796) rotate(-285) translate(-122.3201, -49.7796)" x="120.82008" y="43.7796343" width="3" height="12" rx="1.5"></rect>
+                            <rect id="矩形备份" fill="#B6EEE7" transform="translate(5.2179, 41.0385) rotate(-75) translate(-5.2179, -41.0385)" x="3.7178577" y="36.0384534" width="3" height="10" rx="1.5"></rect>
+                            <circle id="椭圆形" stroke="#A8EAEF" stroke-width="2" cx="104.786006" cy="26.5208153" r="3"></circle>
+                            <polygon id="星形" fill="#B6EEE7" transform="translate(83.286, 7.0711) rotate(-315) translate(-83.286, -7.0711)" points="83.286006 9.57106781 79.7504721 10.6066017 80.786006 7.07106781 79.7504721 3.53553391 83.286006 4.57106781 86.82154 3.53553391 85.786006 7.07106781 86.82154 10.6066017"></polygon>
+                            <rect id="矩形" fill="#B6EEE7" x="113.786006" y="73.5208153" width="8" height="2" rx="1"></rect>
+                            <rect id="矩形" fill="#B6EEE7" transform="translate(117.786, 74.5208) rotate(-270) translate(-117.786, -74.5208)" x="113.786006" y="73.5208153" width="8" height="2" rx="1"></rect>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
