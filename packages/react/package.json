@@ -1,0 +1,19 @@
+{
+  "name": "@sora-ui/react",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Mobile-first React components for Sora UI",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./css": "./src/styles/sora.css"
+  },
+  "dependencies": {
+    "@sora-ui/icons": "*",
+    "@sora-ui/tokens": "*"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}

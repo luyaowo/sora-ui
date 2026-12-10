@@ -1,0 +1,24 @@
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <defs>
+        <rect id="path-1" x="0" y="0" width="38" height="36" rx="3"></rect>
+    </defs>
+    <g id="icon/节点1" stroke="none" fill="none">
+        <path d="M43,6 L43,42 L5,42 L5,6 L43,6 Z M40,9 L8,9 L8,39 L40,39 L40,9 Z" id="矩形" fill="#313233" fill-rule="nonzero"></path>
+        <circle id="椭圆形" fill="#313233" fill-rule="evenodd" cx="31" cy="17" r="3"></circle>
+        <g id="矩形-+-矩形备份-蒙版" stroke-width="1" fill-rule="evenodd" transform="translate(5, 6)">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <g id="蒙版"></g>
+            <g id="编组-2" mask="url(#mask-2)">
+                <g transform="translate(-5.1525, 8.519)" id="编组-3">
+                    <g transform="translate(24.5668, 24.5668) rotate(-315) translate(-24.5668, -24.5668)translate(5.5668, 8.8241)">
+                        <path d="M18,8.48528137 L18,31.4852814 L0,31.4852814 L0,8.48528137 L18,8.48528137 Z M15,11.485 L3,11.485 L3,28.485 L15,28.485 L15,11.485 Z" id="矩形" fill="#313233" fill-rule="nonzero"></path>
+                        <path d="M38,-1.13686838e-13 L38,27 L15,27 L15,-1.13686838e-13 L38,-1.13686838e-13 Z M35,2.999 L18,2.999 L18,23.999 L35,23.999 L35,2.999 Z" id="矩形备份" fill="#313233" fill-rule="nonzero"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

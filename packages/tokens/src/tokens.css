@@ -1,0 +1,208 @@
+/* ==========================================================================
+ * Sora UI Design Tokens
+ * Extracted & calibrated from Sketch Foundations (Color, Typography, Container)
+ * ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+   * 1. Primitive Color Palette (5 functional ramps x 9 steps + Neutrals)
+   *    Derived from Brand Hue H=220 with perceptual lightness calibration
+   * ------------------------------------------------------------------------ */
+
+  /* Brand (Blue, H=220, Normal = Brand6) */
+  --sora-brand-1: #eaf0fe;
+  --sora-brand-2: #d4e1fc;
+  --sora-brand-3: #aac4fa;
+  --sora-brand-4: #81a8f7;
+  --sora-brand-5: #588cf5;
+  --sora-brand-6: #3072f6;
+  --sora-brand-7: #215acc;
+  --sora-brand-8: #123f99;
+  --sora-brand-9: #082766;
+
+  /* Red / Danger (Normal = Red6) */
+  --sora-red-1: #fff1f0;
+  --sora-red-2: #ffe1de;
+  --sora-red-3: #ffbdb5;
+  --sora-red-4: #ff988c;
+  --sora-red-5: #ff7363;
+  --sora-red-6: #ff4e3a;
+  --sora-red-7: #cc3827;
+  --sora-red-8: #992417;
+  --sora-red-9: #66140b;
+
+  /* Orange / Warning (Normal = Orange6) */
+  --sora-orange-1: #fff2e6;
+  --sora-orange-2: #ffe6cc;
+  --sora-orange-3: #ffcc99;
+  --sora-orange-4: #ffb266;
+  --sora-orange-5: #ff9b33;
+  --sora-orange-6: #ff8201;
+  --sora-orange-7: #cc6801;
+  --sora-orange-8: #994e01;
+  --sora-orange-9: #663400;
+
+  /* Green / Success (Normal = Green6) */
+  --sora-green-1: #ebfffb;
+  --sora-green-2: #cbf5ed;
+  --sora-green-3: #9bebdb;
+  --sora-green-4: #6ee0ca;
+  --sora-green-5: #45d6ba;
+  --sora-green-6: #1fccaa;
+  --sora-green-7: #14a387;
+  --sora-green-8: #0b7a65;
+  --sora-green-9: #055243;
+
+  /* Yellow / Caution (Normal = Yellow6) */
+  --sora-yellow-1: #fff8eb;
+  --sora-yellow-2: #fff1d6;
+  --sora-yellow-3: #fadfaa;
+  --sora-yellow-4: #fad282;
+  --sora-yellow-5: #f7c359;
+  --sora-yellow-6: #f6b430;
+  --sora-yellow-7: #c28c1f;
+  --sora-yellow-8: #8f6511;
+  --sora-yellow-9: #5c4007;
+
+  /* Neutral Scale (Gray1 darkest -> Gray8 lightest) */
+  --sora-white: #ffffff;
+  --sora-gray-1: #18191a;
+  --sora-gray-2: #313233;
+  --sora-gray-3: #626366;
+  --sora-gray-4: #939599;
+  --sora-gray-5: #c4c7cc;
+  --sora-gray-6: #dce0e6;
+  --sora-gray-7: #e8eaed;
+  --sora-gray-8: #f0f2f5;
+  --sora-bg-page-raw: #f5f5f5;
+
+  /* ------------------------------------------------------------------------
+   * 2. Semantic Tokens (Light Mode Default)
+   * ------------------------------------------------------------------------ */
+  --sora-color-primary: var(--sora-brand-6);
+  --sora-color-primary-hover: var(--sora-brand-5);
+  --sora-color-primary-active: var(--sora-brand-7);
+  --sora-color-primary-soft: var(--sora-brand-1);
+
+  --sora-color-success: var(--sora-green-6);
+  --sora-color-success-soft: var(--sora-green-1);
+  --sora-color-warning: var(--sora-orange-6);
+  --sora-color-warning-soft: var(--sora-orange-1);
+  --sora-color-danger: var(--sora-red-6);
+  --sora-color-danger-soft: var(--sora-red-1);
+  --sora-color-caution: var(--sora-yellow-6);
+  --sora-color-caution-soft: var(--sora-yellow-1);
+
+  /* Text & Icon Hierarchy (Font1 ~ Font5) */
+  --sora-text-primary: var(--sora-gray-1);     /* Font1 #18191A */
+  --sora-text-regular: var(--sora-gray-2);     /* Font2 #313233 */
+  --sora-text-secondary: var(--sora-gray-3);   /* Font3 #626366 */
+  --sora-text-tertiary: var(--sora-gray-4);    /* Font4 #939599 */
+  --sora-text-placeholder: var(--sora-gray-5); /* Font5 #C4C7CC */
+  --sora-text-inverse: #ffffff;
+
+  /* Surfaces & Borders */
+  --sora-surface-page: var(--sora-bg-page-raw);
+  --sora-surface-card: var(--sora-white);
+  --sora-surface-subtle: var(--sora-gray-8);
+  --sora-surface-hover: var(--sora-gray-7);
+  --sora-border-subtle: var(--sora-gray-7);
+  --sora-border-default: var(--sora-gray-6);
+  --sora-border-strong: var(--sora-gray-5);
+
+  /* ------------------------------------------------------------------------
+   * 3. Typography Scale (7 Levels from Typograghy.sketch)
+   * ------------------------------------------------------------------------ */
+  --sora-font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Text", "MiSans", "Helvetica Neue", Arial, sans-serif;
+  --sora-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  --sora-text-display-size: 24px;
+  --sora-text-display-lh: 32px;
+  --sora-text-headline-size: 22px;
+  --sora-text-headline-lh: 30px;
+  --sora-text-title-size: 17px;
+  --sora-text-title-lh: 24px;
+  --sora-text-body-size: 15px;
+  --sora-text-body-lh: 22px;
+  --sora-text-body2-size: 14px;
+  --sora-text-body2-lh: 20px;
+  --sora-text-support-size: 13px;
+  --sora-text-support-lh: 18px;
+  --sora-text-label-size: 12px;
+  --sora-text-label-lh: 16px;
+
+  --sora-weight-regular: 400;
+  --sora-weight-medium: 500;
+  --sora-weight-semibold: 600;
+
+  /* ------------------------------------------------------------------------
+   * 4. Container Radius (from Container.sketch)
+   * ------------------------------------------------------------------------ */
+  --sora-radius-none: 0px;
+  --sora-radius-xs: 2px;
+  --sora-radius-sm: 4px;
+  --sora-radius-md: 8px;
+  --sora-radius-lg: 12px;
+  --sora-radius-xl: 16px;
+  --sora-radius-full: 9999px;
+
+  /* ------------------------------------------------------------------------
+   * 5. Spacing Scale (4px base grid)
+   * ------------------------------------------------------------------------ */
+  --sora-space-1: 4px;
+  --sora-space-2: 8px;
+  --sora-space-3: 12px;
+  --sora-space-4: 16px;
+  --sora-space-5: 20px;
+  --sora-space-6: 24px;
+  --sora-space-8: 32px;
+  --sora-space-10: 40px;
+
+  /* ------------------------------------------------------------------------
+   * 6. Elevation & Motion
+   * ------------------------------------------------------------------------ */
+  --sora-shadow-sm: 0 1px 2px rgba(24, 25, 26, 0.05);
+  --sora-shadow-md: 0 4px 12px rgba(24, 25, 26, 0.08);
+  --sora-shadow-lg: 0 10px 28px rgba(24, 25, 26, 0.12);
+
+  --sora-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --sora-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --sora-duration-fast: 140ms;
+  --sora-duration-normal: 220ms;
+}
+
+/* Dark Theme Semantic Overrides */
+[data-theme="dark"] {
+  --sora-color-primary: var(--sora-brand-5);
+  --sora-color-primary-hover: var(--sora-brand-4);
+  --sora-color-primary-active: var(--sora-brand-6);
+  --sora-color-primary-soft: rgba(48, 114, 246, 0.16);
+
+  --sora-color-success: var(--sora-green-5);
+  --sora-color-success-soft: rgba(31, 204, 170, 0.16);
+  --sora-color-warning: var(--sora-orange-5);
+  --sora-color-warning-soft: rgba(255, 130, 1, 0.16);
+  --sora-color-danger: var(--sora-red-5);
+  --sora-color-danger-soft: rgba(255, 78, 58, 0.16);
+  --sora-color-caution: var(--sora-yellow-5);
+  --sora-color-caution-soft: rgba(246, 180, 48, 0.16);
+
+  --sora-text-primary: #f5f7fa;
+  --sora-text-regular: #d8dce3;
+  --sora-text-secondary: #9da3ae;
+  --sora-text-tertiary: #6e7582;
+  --sora-text-placeholder: #505662;
+  --sora-text-inverse: #18191a;
+
+  --sora-surface-page: #111214;
+  --sora-surface-card: #1b1d21;
+  --sora-surface-subtle: #24272c;
+  --sora-surface-hover: #2d3138;
+  --sora-border-subtle: #282b31;
+  --sora-border-default: #343840;
+  --sora-border-strong: #464c57;
+
+  --sora-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --sora-shadow-md: 0 6px 16px rgba(0, 0, 0, 0.36);
+  --sora-shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.48);
+}

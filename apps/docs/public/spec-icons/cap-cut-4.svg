@@ -1,0 +1,17 @@
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <g id="icon/端点/直角/4" stroke="none" fill="none">
+        
+        <rect id="矩形" fill="#313233" fill-rule="evenodd" x="13" y="5" width="22" height="3"></rect>
+        <path d="M14,5 L14,8 L9,8 L9,41 L24,41 L24,44 L9,44 C7.34314575,44 6,42.6568542 6,41 L6,8 C6,6.34314575 7.34314575,5 9,5 L14,5 Z M39,5 C40.6568542,5 42,6.34314575 42,8 L42,23 L39,23 L39,8 L34,8 L34,5 L39,5 Z" id="形状结合" fill="#313233" fill-rule="nonzero"></path>
+        <rect id="矩形" fill="#313233" fill-rule="evenodd" x="15" y="16" width="18" height="3"></rect>
+        <rect id="矩形备份" fill="#313233" fill-rule="evenodd" x="15" y="23" width="18" height="3"></rect>
+        <rect id="矩形备份-2" fill="#313233" fill-rule="evenodd" x="15" y="30" width="9" height="3"></rect>
+        <g id="编组-2" stroke-width="1" fill-rule="evenodd" transform="translate(28, 28.5)" fill="#313233">
+            <rect id="矩形备份-5" x="0" y="6.5" width="16" height="3"></rect>
+            <rect id="矩形备份-6" transform="translate(8, 8) rotate(-270) translate(-8, -8)" x="1.13686838e-13" y="6.5" width="16" height="3"></rect>
+        </g>
+        <rect id="矩形备份-8" fill="#F97836" fill-rule="evenodd" x="39" y="20" width="3" height="3"></rect>
+        <rect id="矩形备份-8" fill="#F97836" fill-rule="evenodd" x="21" y="41" width="3" height="3"></rect>
+    </g>
+</svg>

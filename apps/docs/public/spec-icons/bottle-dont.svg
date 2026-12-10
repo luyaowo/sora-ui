@@ -1,0 +1,11 @@
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <g id="icon/corner备份" stroke="none" fill="none">
+        <path d="M37,13 C38.6568542,13 40,14.3431458 40,16 L40,40 C40,41.6568542 38.6568542,43 37,43 L11,43 C9.34314575,43 8,41.6568542 8,40 L8,16 C8,14.3431458 9.34314575,13 11,13 L37,13 Z M37,16 L11,16 L11,40 L37,40 L37,16 Z" id="矩形" fill="#313233" fill-rule="nonzero"></path>
+        <rect id="矩形" fill="#313233" fill-rule="evenodd" x="12" y="4" width="24" height="3"></rect>
+        <rect id="矩形" fill="#313233" fill-rule="evenodd" x="16" y="7" width="3" height="6"></rect>
+        <rect id="矩形备份" fill="#313233" fill-rule="evenodd" x="29" y="7" width="3" height="6"></rect>
+        <rect id="矩形" fill="#313233" fill-rule="evenodd" x="18" y="26" width="12" height="3"></rect>
+        <rect id="矩形备份" fill="#313233" fill-rule="evenodd" transform="translate(24, 27.5) rotate(-270) translate(-24, -27.5)" x="18" y="26" width="12" height="3"></rect>
+    </g>
+</svg>

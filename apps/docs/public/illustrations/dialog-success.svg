@@ -1,0 +1,31 @@
+<svg width="64px" height="64px" viewBox="0 0 64 64" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#A7EEF2" offset="0%"></stop>
+            <stop stop-color="#5ACCD4" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#F0FEFF" offset="0%"></stop>
+            <stop stop-color="#D9FAFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="组件" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="小插画-illustration" transform="translate(-156, -173)">
+            <g id="编组" transform="translate(28, 149)">
+                <g id="编组" transform="translate(128, 24)">
+                    <circle id="椭圆形" fill="#3BC8B1" opacity="0.145326126" cx="32" cy="32" r="32"></circle>
+                    <rect id="矩形" fill="url(#linearGradient-1)" x="14.610101" y="10.6666667" width="30.5131313" height="41.9555556" rx="6"></rect>
+                    <rect id="矩形" fill="url(#linearGradient-2)" x="17.7777778" y="14.2222222" width="24.1777778" height="34.8444444" rx="2"></rect>
+                    <circle id="椭圆形" fill="#8EE3E8" cx="22.4" cy="19.5555556" r="1.77777778"></circle>
+                    <rect id="矩形" fill="#8EE3E8" x="27.0222222" y="18.4888889" width="12.8" height="2.13333333" rx="1.06666667"></rect>
+                    <rect id="矩形" fill="#8EE3E8" x="19.9111111" y="27.7333333" width="19.9111111" height="2.13333333" rx="1.06666667"></rect>
+                    <rect id="矩形备份-2" fill="#8EE3E8" x="19.9111111" y="32.7111111" width="14.6014815" height="2.13333333" rx="1.06666667"></rect>
+                    <rect id="矩形备份-3" fill="#8EE3E8" x="19.9111111" y="38.4" width="9.95555556" height="2.13333333" rx="1.06666667"></rect>
+                    <circle id="椭圆形" fill="#5EC9D8" cx="41.6" cy="45.8666667" r="8.17777778"></circle>
+                    <polygon id="路径-7" fill="#FFFFFF" points="37.2964487 44.8106763 40.7412316 47.5816959 45.8857237 43.3777778 46.9333333 44.003099 40.7412316 49.7777778 36.9777778 45.6985923"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

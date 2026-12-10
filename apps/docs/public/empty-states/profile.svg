@@ -1,0 +1,77 @@
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#D8EAFF" offset="0%"></stop>
+            <stop stop-color="#B0D0FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#EFF9FF" offset="0%"></stop>
+            <stop stop-color="#E8F0FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#ACCEFF" offset="0%"></stop>
+            <stop stop-color="#D9EBFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-4">
+            <stop stop-color="#ACCEFF" offset="0%"></stop>
+            <stop stop-color="#D9EBFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-5">
+            <stop stop-color="#ACCEFF" offset="0%"></stop>
+            <stop stop-color="#D9EBFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#DBEBFF" offset="0%"></stop>
+            <stop stop-color="#B4D2FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0.244916725%" x2="50%" y2="89.6591148%" id="linearGradient-7">
+            <stop stop-color="#C3DCFF" offset="0%"></stop>
+            <stop stop-color="#F4F8FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#D8EAFF" offset="0%"></stop>
+            <stop stop-color="#B0D0FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="97.9430726%" id="linearGradient-9">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#E6EFFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="-2.25594231e-12%" x2="50%" y2="100%" id="linearGradient-10">
+            <stop stop-color="#A3CBFF" offset="0%"></stop>
+            <stop stop-color="#BCDAFE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-11">
+            <stop stop-color="#EEEEEE" offset="0%"></stop>
+            <stop stop-color="#D5E7FF" offset="0%"></stop>
+            <stop stop-color="#B5D3FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-12">
+            <stop stop-color="#EEEEEE" offset="0%"></stop>
+            <stop stop-color="#D5E7FF" offset="0%"></stop>
+            <stop stop-color="#B5D3FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Default/暂无档案" stroke="none" fill="none" fill-rule="evenodd">
+        <g id="编组-3" stroke-width="1" transform="translate(57, 38)">
+            <g id="编组-2">
+                <rect id="矩形" fill="url(#linearGradient-1)" x="0" y="9" width="74" height="92" rx="6"></rect>
+                <rect id="矩形" fill="url(#linearGradient-2)" x="9" y="19" width="56" height="70" rx="4"></rect>
+                <rect id="矩形" fill="url(#linearGradient-3)" x="18" y="31" width="36" height="5" rx="2.5"></rect>
+                <rect id="矩形备份-2" fill="url(#linearGradient-4)" x="18" y="44" width="30" height="5" rx="2.5"></rect>
+                <rect id="矩形备份-6" fill="url(#linearGradient-5)" x="18" y="57" width="20" height="5" rx="2.5"></rect>
+                <path d="M37,0 C39.6923882,0 41.875,2.18261184 41.875,4.875 L47.6,4.875 C48.9254834,4.875 50,5.9495166 50,7.275 L50,10.6 C50,11.9254834 48.9254834,13 47.6,13 L26.4,13 C25.0745166,13 24,11.9254834 24,10.6 L24,7.275 C24,5.9495166 25.0745166,4.875 26.4,4.875 L32.125,4.875 C32.125,2.18261184 34.3076118,0 37,0 Z" id="形状结合" fill="url(#linearGradient-6)"></path>
+            </g>
+            <g id="编组" transform="translate(52, 56)">
+                <rect id="矩形" fill="url(#linearGradient-7)" x="13.1034662" y="25.6844642" width="7.95756301" height="10.6744186"></rect>
+                <path d="M13.1041177,30.8619091 L13.1034662,30.9403235 C14.901478,33.7136619 16.2277385,35.1003311 17.0822477,35.1003311 C17.9367568,35.1003311 19.2630173,33.7136619 21.0610292,30.9403235 L21.073565,30.8853609 C24.0480338,31.2857238 27.9718391,32.2597726 30.4137023,34.6199341 C34.7661329,38.8269508 33.9368675,48.516575 33.9368675,48.516575 C28.2911623,50.1721917 22.645457,51 16.9997517,51 C11.3540465,51 5.70834121,50.1721917 0.0626359386,48.516575 C0.0626359386,48.516575 -0.766629375,38.8269508 3.58580115,34.6199341 C6.07674278,32.2123363 10.1097957,31.2471294 13.1041177,30.8619091 Z" id="形状结合" fill="url(#linearGradient-8)"></path>
+                <path d="M17.0822477,0 C24.2373455,0 30.0376984,5.74966317 30.0376984,12.8422321 C30.0376984,16.0863305 28.8242109,19.0494806 26.8226407,21.3099951 L26.821626,13.4446324 L20.3355979,13.4446324 L19.6995311,10.8416043 L18.5219758,13.4446324 L6.82584919,13.4446324 L6.82545334,20.6887441 C5.13349544,18.5187323 4.12679696,15.7970183 4.12679696,12.8422321 C4.12679696,5.74966317 9.92714982,0 17.0822477,0 Z" id="形状结合" fill="#99C3FF"></path>
+                <path d="M19.6995311,10.8416043 L20.3355979,13.4446324 L26.821626,13.4446324 L26.8217502,15.4527603 C26.9449334,15.4302794 27.0712347,15.4186047 27.1999007,15.4186047 C28.5254035,15.4186047 29.5999357,16.6576306 29.5999357,18.1860465 C29.5999357,19.7144624 28.5254035,20.9534884 27.1999007,20.9534884 C27.0712347,20.9534884 26.9449334,20.9418136 26.8217502,20.9193328 L26.8232243,21.0963224 C25.4499489,25.3127391 21.4870004,28.3599293 16.8123425,28.3599293 C12.0739419,28.3599293 8.06679248,25.2290708 6.74673277,20.9231924 C6.632969,20.943723 6.51727198,20.9534884 6.39959695,20.9534884 C5.07409419,20.9534884 3.9995619,19.7144624 3.9995619,18.1860465 C3.9995619,16.6576306 5.07409419,15.4186047 6.39959695,15.4186047 C6.54485752,15.4186047 6.68710401,15.4334851 6.82525247,15.461996 L6.82584919,13.4446324 L18.5219758,13.4446324 L19.6995311,10.8416043 Z" id="形状结合" fill="url(#linearGradient-9)"></path>
+                <path d="M9.15587893,31.8611809 C9.39337688,30.8571287 10.7092393,30.4396077 13.1034662,30.6086179 C13.5114256,31.6004604 14.0284939,32.4311948 14.6546712,33.100821 C15.1811738,33.6638564 15.9235475,34.2066594 16.8817924,34.72923 C16.9488252,34.7657858 17.0001862,34.817014 17.035445,34.8758148 C17.0643094,34.8363711 17.1045722,34.8017796 17.1537337,34.774859 C18.1577474,34.2250649 18.921171,33.670612 19.4440046,33.1115003 C20.0701818,32.441874 20.5602352,31.6075799 20.9141645,30.6086179 C23.4610351,30.4675259 24.9026133,30.8592571 25.2388991,31.7838114 C25.7433277,33.170643 20.7267515,36.3068413 19.2935374,36.148114 C18.5638673,36.0673035 17.8542323,35.8445186 17.1646324,35.4797592 C17.0939754,35.4423856 17.0404614,35.3891567 17.0043294,35.3279473 L16.979477,35.3601507 L16.9108135,35.4150111 C16.275896,35.8185689 15.5880037,36.061373 14.8471365,36.1434235 C13.4139225,36.3021509 8.799632,33.3672591 9.15587893,31.8611809 Z" id="形状结合" fill="url(#linearGradient-10)"></path>
+            </g>
+        </g>
+        <polygon id="星形" fill="url(#linearGradient-11)" transform="translate(159.5648, 54.4053) rotate(-315) translate(-159.5648, -54.4053)" points="159.581229 59.0914658 152.960762 61.0092974 154.878593 54.3888297 152.914255 47.7547405 159.548344 49.7190788 166.168812 47.8012472 164.25098 54.4217149 166.215319 61.0558041"></polygon>
+        <polygon id="星形备份" fill="url(#linearGradient-12)" points="37.903034 152.581373 34 150.443811 37.903034 148.306249 40.0376742 144.397873 42.1723144 148.306249 46.0753485 150.443811 42.1723144 152.581373 40.0376742 156.489749"></polygon>
+        <ellipse id="椭圆形" fill="#ECF5FF" cx="100" cy="163" rx="28" ry="5"></ellipse>
+    </g>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "name": "sora-ui",
+  "private": true,
+  "description": "Sora UI — A mobile-first open-source design system, icon library, and React component kit.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@sora-ui/docs",
+    "build": "npm run build --workspace=@sora-ui/docs",
+    "icons:build": "node packages/icons/scripts/build-icons.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "browserslist": [
+    "defaults"
+  ]
+}

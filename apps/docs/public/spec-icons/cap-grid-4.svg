@@ -1,0 +1,14 @@
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <g id="icon/端点/直角/2备份-4" stroke="none" fill="none" fill-rule="evenodd" stroke-width="1">
+        <g id="编组-2" transform="translate(24, 23.6667) rotate(-270) translate(-24, -23.6667)translate(7, 6.1972)" fill="#292F38">
+            <path d="M17,0 L34,11.332 L34,14.938 L17,3.60577564 L0,14.938 L0,11.332 L17,0 Z" id="形状结合" fill-rule="nonzero"></path>
+            <path d="M17,10 L34,21.332 L34,24.938 L17,13.6057756 L0,24.938 L0,21.332 L17,10 Z" id="形状结合备份" fill-rule="nonzero"></path>
+            <path d="M17,20 L34,31.332 L34,34.938 L17,23.6057756 L0,34.938 L0,31.332 L17,20 Z" id="形状结合备份-2" fill-rule="nonzero"></path>
+        </g>
+        <g id="编组-3" transform="translate(20.1, 23.5) rotate(-270) translate(-20.1, -23.5)translate(2.1, 9.5)" fill="#F97836">
+            <polygon id="路径-16备份-2" fill-rule="nonzero" transform="translate(0.5, 14) rotate(-270) translate(-0.5, -14)" points="14.5 13.5 14.5 13.7 -13.5 13.7 -13.5 13.5"></polygon>
+            <polygon id="路径-16备份-3" fill-rule="nonzero" transform="translate(35.5, 14) scale(-1, 1) rotate(-270) translate(-35.5, -14)" points="49.5 13.5 49.5 13.7 21.5 13.7 21.5 13.5"></polygon>
+        </g>
+    </g>
+</svg>
