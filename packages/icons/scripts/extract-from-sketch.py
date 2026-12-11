@@ -7,7 +7,7 @@ import subprocess
 from pathlib import Path
 
 PKG_ROOT = Path(__file__).resolve().parent.parent
-SKETCH_FILE = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("SORA_ICON_SKETCH", "icon_library.sketch")
+SKETCH_FILE = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("EXORA_ICON_SKETCH", "icon_library.sketch")
 SKETCHTOOL = "/Applications/Sketch.app/Contents/MacOS/sketchtool"
 OUT_RAW = str(PKG_ROOT / "raw-svg")
 MANIFEST_PATH = str(PKG_ROOT / "raw-svg" / "manifest.json")

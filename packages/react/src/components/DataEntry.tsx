@@ -6,7 +6,7 @@ import {
   CloseCircleIcon,
   StarIcon,
   Star2Icon,
-} from '@sora-ui/icons';
+} from '@exora-ui/icons';
 
 /* --------------------------------------------------------------------------
  * Input
@@ -41,81 +41,81 @@ export const Input: React.FC<InputProps> = ({
 }) => {
   if (layout === 'horizontal') {
     return (
-      <div className={`sora-cell-input ${error ? 'is-error' : ''} ${className}`.trim()}>
+      <div className={`exo-cell-input ${error ? 'is-error' : ''} ${className}`.trim()}>
         {label && (
-          <label className="sora-cell-input__label">
+          <label className="exo-cell-input__label">
             <span>{label}</span>
-            {required && <span className="sora-field__req">*</span>}
+            {required && <span className="exo-field__req">*</span>}
           </label>
         )}
-        <div className="sora-cell-input__main">
-          <div className="sora-cell-input__row">
+        <div className="exo-cell-input__main">
+          <div className="exo-cell-input__row">
             <input
-              className="sora-input__el"
+              className="exo-input__el"
               value={value}
               maxLength={maxLength}
               onChange={(e) => onChange(e.target.value)}
               {...props}
             />
             {showCount && maxLength && (
-              <span className="sora-cell-input__count">
+              <span className="exo-cell-input__count">
                 {value.length}/{maxLength}
               </span>
             )}
             {clearable && value && !props.disabled && (
               <button
                 type="button"
-                className="sora-input__clear"
+                className="exo-input__clear"
                 aria-label="清空"
                 onClick={() => onChange('')}
               >
                 <CloseCircleIcon size={15} />
               </button>
             )}
-            {unit && <span className="sora-cell-input__unit">{unit}</span>}
+            {unit && <span className="exo-cell-input__unit">{unit}</span>}
             {suffix}
           </div>
-          {error && <div className="sora-field__error">{error}</div>}
+          {error && <div className="exo-field__error">{error}</div>}
         </div>
       </div>
     );
   }
 
   return (
-    <div className={`sora-field ${error ? 'sora-field--error' : ''} ${className}`.trim()}>
+    <div className={`exo-field ${error ? 'exo-field--error' : ''} ${className}`.trim()}>
       {label && (
-        <label className="sora-field__label">
+        <label className="exo-field__label">
           {label}
-          {required && <span className="sora-field__req">*</span>}
+          {required && <span className="exo-field__req">*</span>}
         </label>
       )}
-      <div className="sora-input">
+      <div className="exo-input">
         <input
-          className="sora-input__el"
+          className="exo-input__el"
           value={value}
           maxLength={maxLength}
           onChange={(e) => onChange(e.target.value)}
           {...props}
         />
         {showCount && maxLength && (
-          <span className="sora-cell-input__count">
+          <span className="exo-cell-input__count">
             {value.length}/{maxLength}
           </span>
         )}
         {clearable && value && !props.disabled && (
           <button
             type="button"
-            className="sora-input__clear"
+            className="exo-input__clear"
             aria-label="清空"
             onClick={() => onChange('')}
           >
             <CloseCircleIcon size={16} />
           </button>
         )}
-        {unit && <span className="sora-cell-input__unit">{unit}</span>}
+        {unit && <span className="exo-cell-input__unit">{unit}</span>}
         {suffix}
       </div>
-      {error && <div className="sora-field__error">{error}</div>}
+      {error && <div className="exo-field__error">{error}</div>}
     </div>
   );
 };
@@ -143,11 +143,11 @@ export const Textarea: React.FC<TextareaProps> = ({
   className = '',
   ...props
 }) => (
-  <div className={`sora-field ${error ? 'sora-field--error' : ''} ${className}`.trim()}>
-    {label && <label className="sora-field__label">{label}</label>}
-    <div className={`sora-textarea ${props.disabled ? 'is-disabled' : ''}`.trim()}>
+  <div className={`exo-field ${error ? 'exo-field--error' : ''} ${className}`.trim()}>
+    {label && <label className="exo-field__label">{label}</label>}
+    <div className={`exo-textarea ${props.disabled ? 'is-disabled' : ''}`.trim()}>
       <textarea
-        className="sora-textarea__el"
+        className="exo-textarea__el"
         value={value}
         rows={rows}
         maxLength={maxLength}
@@ -155,12 +155,12 @@ export const Textarea: React.FC<TextareaProps> = ({
         {...props}
       />
       {showCount && maxLength && (
-        <div className="sora-textarea__count">
+        <div className="exo-textarea__count">
           {value.length}/{maxLength}
         </div>
       )}
     </div>
-    {error && <div className="sora-field__error">{error}</div>}
+    {error && <div className="exo-field__error">{error}</div>}
   </div>
 );
 
@@ -189,14 +189,14 @@ export const Checkbox: React.FC<CheckboxProps> = ({
     role="checkbox"
     aria-checked={checked}
     disabled={disabled}
-    className={`sora-check ${checked ? 'is-checked' : ''} ${placement === 'right' ? 'is-right' : ''}`.trim()}
+    className={`exo-check ${checked ? 'is-checked' : ''} ${placement === 'right' ? 'is-right' : ''}`.trim()}
     onClick={() => onChange(!checked)}
   >
-    {placement === 'right' && label && <span className="sora-check__label">{label}</span>}
-    <span className={`sora-check__box sora-check__box--${shape}`}>
+    {placement === 'right' && label && <span className="exo-check__label">{label}</span>}
+    <span className={`exo-check__box exo-check__box--${shape}`}>
       {checked && <CheckIcon size={13} color="#ffffff" />}
     </span>
-    {placement === 'left' && label && <span className="sora-check__label">{label}</span>}
+    {placement === 'left' && label && <span className="exo-check__label">{label}</span>}
   </button>
 );
 
@@ -224,7 +224,7 @@ export const RadioGroup: React.FC<RadioGroupProps> = ({
   direction = 'vertical',
   variant = 'dot',
 }) => (
-  <div className={`sora-radio-group sora-radio-group--${direction} sora-radio-group--${variant}`} role="radiogroup">
+  <div className={`exo-radio-group exo-radio-group--${direction} exo-radio-group--${variant}`} role="radiogroup">
     {options.map((opt) => {
       const checked = opt.value === value;
       return (
@@ -234,12 +234,12 @@ export const RadioGroup: React.FC<RadioGroupProps> = ({
           role="radio"
           aria-checked={checked}
           disabled={opt.disabled}
-          className={`sora-radio ${checked ? 'is-checked' : ''} ${variant === 'check' ? 'is-check' : ''}`.trim()}
+          className={`exo-radio ${checked ? 'is-checked' : ''} ${variant === 'check' ? 'is-check' : ''}`.trim()}
           onClick={() => onChange(opt.value)}
         >
-          {variant === 'dot' && <span className="sora-radio__dot" />}
-          <span className="sora-check__label">{opt.label}</span>
-          {variant === 'check' && checked && <CheckIcon size={15} color="var(--sora-color-primary)" />}
+          {variant === 'dot' && <span className="exo-radio__dot" />}
+          <span className="exo-check__label">{opt.label}</span>
+          {variant === 'check' && checked && <CheckIcon size={15} color="var(--exo-color-primary)" />}
         </button>
       );
     })}
@@ -266,20 +266,20 @@ export const Stepper: React.FC<StepperProps> = ({
   step = 1,
   disabled = false,
 }) => (
-  <div className="sora-stepper">
+  <div className="exo-stepper">
     <button
       type="button"
-      className="sora-stepper__btn"
+      className="exo-stepper__btn"
       aria-label="减少"
       disabled={disabled || value <= min}
       onClick={() => onChange(Math.max(min, value - step))}
     >
       <MinusIcon size={14} />
     </button>
-    <span className="sora-stepper__val">{value}</span>
+    <span className="exo-stepper__val">{value}</span>
     <button
       type="button"
-      className="sora-stepper__btn"
+      className="exo-stepper__btn"
       aria-label="增加"
       disabled={disabled || value >= max}
       onClick={() => onChange(Math.min(max, value + step))}
@@ -320,16 +320,16 @@ export const Slider: React.FC<SliderProps> = ({
     const leftPct = Math.max(0, Math.min(100, ((start - min) / (max - min)) * 100));
     const rightPct = Math.max(0, Math.min(100, ((end - min) / (max - min)) * 100));
     return (
-      <div className="sora-slider sora-slider--range">
-        <div className="sora-slider__track">
+      <div className="exo-slider exo-slider--range">
+        <div className="exo-slider__track">
           <div
-            className="sora-slider__fill"
+            className="exo-slider__fill"
             style={{ left: `${leftPct}%`, width: `${Math.max(0, rightPct - leftPct)}%` }}
           />
         </div>
         <input
           type="range"
-          className="sora-slider__input sora-slider__input--range"
+          className="exo-slider__input exo-slider__input--range"
           min={min}
           max={max}
           step={step}
@@ -342,7 +342,7 @@ export const Slider: React.FC<SliderProps> = ({
         />
         <input
           type="range"
-          className="sora-slider__input sora-slider__input--range"
+          className="exo-slider__input exo-slider__input--range"
           min={min}
           max={max}
           step={step}
@@ -359,13 +359,13 @@ export const Slider: React.FC<SliderProps> = ({
 
   const pct = Math.max(0, Math.min(100, ((value - min) / (max - min)) * 100));
   return (
-    <div className="sora-slider">
-      <div className="sora-slider__track">
-        <div className="sora-slider__fill" style={{ width: `${pct}%` }} />
+    <div className="exo-slider">
+      <div className="exo-slider__track">
+        <div className="exo-slider__fill" style={{ width: `${pct}%` }} />
       </div>
       <input
         type="range"
-        className="sora-slider__input"
+        className="exo-slider__input"
         min={min}
         max={max}
         step={step}
@@ -397,8 +397,8 @@ export const Rate: React.FC<RateProps> = ({
   readOnly = false,
   extra,
 }) => (
-  <div className="sora-rate-wrap">
-    <div className="sora-rate" role="radiogroup" aria-label="评分">
+  <div className="exo-rate-wrap">
+    <div className="exo-rate" role="radiogroup" aria-label="评分">
       {Array.from({ length: count }, (_, idx) => {
         const score = idx + 1;
         const active = score <= value;
@@ -406,20 +406,20 @@ export const Rate: React.FC<RateProps> = ({
           <button
             key={score}
             type="button"
-            className={`sora-rate__star ${active ? 'is-active' : ''}`}
+            className={`exo-rate__star ${active ? 'is-active' : ''}`}
             aria-label={`${score} 星`}
             disabled={readOnly}
             onClick={() => onChange?.(score)}
           >
             {active ? (
-              <StarIcon size={size} color="var(--sora-color-warning)" />
+              <StarIcon size={size} color="var(--exo-color-warning)" />
             ) : (
-              <Star2Icon size={size} color="var(--sora-border-strong)" />
+              <Star2Icon size={size} color="var(--exo-border-strong)" />
             )}
           </button>
         );
       })}
     </div>
-    {extra && <span className="sora-rate__extra">{extra}</span>}
+    {extra && <span className="exo-rate__extra">{extra}</span>}
   </div>
 );

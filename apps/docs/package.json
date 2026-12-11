@@ -1,17 +1,30 @@
 {
-  "name": "@sora-ui/docs",
+  "name": "@exora-ui/docs",
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "description": "Documentation and interactive examples for Exora UI.",
+  "keywords": [
+    "exora-ui",
+    "react",
+    "documentation",
+    "design-system"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luyaowo/exora-ui.git",
+    "directory": "apps/docs"
+  },
+  "homepage": "https://github.com/luyaowo/exora-ui",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
-    "@sora-ui/icons": "*",
-    "@sora-ui/react": "*",
-    "@sora-ui/tokens": "*",
+    "@exora-ui/icons": "*",
+    "@exora-ui/react": "*",
+    "@exora-ui/tokens": "*",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

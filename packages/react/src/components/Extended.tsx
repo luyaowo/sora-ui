@@ -5,7 +5,7 @@ import {
   ChevronDownIcon,
   ChevronRightIcon,
   CloseIcon,
-} from '@sora-ui/icons';
+} from '@exora-ui/icons';
 
 /* --------------------------------------------------------------------------
  * Overlay (背景遮罩 / Alpha)
@@ -28,10 +28,10 @@ export const Overlay: React.FC<OverlayProps> = ({
   if (!open) return null;
   return (
     <div
-      className={`sora-overlay sora-overlay--${opacity} ${contained ? 'sora-overlay--contained' : ''}`}
+      className={`exo-overlay exo-overlay--${opacity} ${contained ? 'exo-overlay--contained' : ''}`}
       onClick={onClick}
     >
-      <div className="sora-overlay__inner" onClick={(e) => e.stopPropagation()}>
+      <div className="exo-overlay__inner" onClick={(e) => e.stopPropagation()}>
         {children}
       </div>
     </div>
@@ -60,8 +60,8 @@ export const DropdownMenu: React.FC<DropdownMenuProps> = ({ items }) => {
   const activeItem = items.find((it) => it.key === openKey);
 
   return (
-    <div className="sora-dropdown">
-      <div className="sora-dropdown__bar">
+    <div className="exo-dropdown">
+      <div className="exo-dropdown__bar">
         {items.map((it) => {
           const isOpen = it.key === openKey;
           const currentLabel = it.options.find((o) => o.value === it.value)?.label ?? it.value;
@@ -69,32 +69,32 @@ export const DropdownMenu: React.FC<DropdownMenuProps> = ({ items }) => {
             <button
               key={it.key}
               type="button"
-              className={`sora-dropdown__trigger ${isOpen ? 'is-open' : ''}`}
+              className={`exo-dropdown__trigger ${isOpen ? 'is-open' : ''}`}
               onClick={() => setOpenKey(isOpen ? null : it.key)}
             >
               <span>{currentLabel}</span>
-              <ChevronDownIcon size={14} className="sora-dropdown__arrow" />
+              <ChevronDownIcon size={14} className="exo-dropdown__arrow" />
             </button>
           );
         })}
       </div>
 
       {activeItem && (
-        <div className="sora-dropdown__panel">
+        <div className="exo-dropdown__panel">
           {activeItem.options.map((opt) => {
             const selected = opt.value === activeItem.value;
             return (
               <button
                 key={opt.value}
                 type="button"
-                className={`sora-dropdown__option ${selected ? 'is-selected' : ''}`}
+                className={`exo-dropdown__option ${selected ? 'is-selected' : ''}`}
                 onClick={() => {
                   activeItem.onChange(opt.value);
                   setOpenKey(null);
                 }}
               >
                 <span>{opt.label}</span>
-                {selected && <CheckIcon size={15} color="var(--sora-color-primary)" />}
+                {selected && <CheckIcon size={15} color="var(--exo-color-primary)" />}
               </button>
             );
           })}
@@ -149,7 +149,7 @@ export const Cascader: React.FC<CascaderProps> = ({
   let cursor: CascaderNode[] | undefined = options;
   let i = 0;
   while (cursor && cursor.length > 0) {
-    const picked = cursor.find((n) => n.value === path[i]);
+    const picked: CascaderNode | undefined = cursor.find((n) => n.value === path[i]);
     tabs.push({ label: picked ? picked.label : '请选择', list: cursor });
     if (!picked || !picked.children?.length) break;
     cursor = picked.children;
@@ -168,7 +168,7 @@ export const Cascader: React.FC<CascaderProps> = ({
       const labels: string[] = [];
       let cur: CascaderNode[] | undefined = options;
       for (const v of nextPath) {
-        const hit = cur?.find((n) => n.value === v);
+        const hit: CascaderNode | undefined = cur?.find((n) => n.value === v);
         if (hit) {
           labels.push(hit.label);
           cur = hit.children;
@@ -180,42 +180,42 @@ export const Cascader: React.FC<CascaderProps> = ({
   };
 
   return (
-    <div className={`sora-overlay sora-overlay--bottom ${contained ? 'sora-overlay--contained' : ''}`} role="dialog" aria-modal="true">
-      <div className="sora-overlay__backdrop" onClick={onClose} />
-      <div className="sora-picker">
-        <div className="sora-picker__head">
-          <span className="sora-picker__title">{title}</span>
-          <button type="button" className="sora-picker__close" aria-label="关闭" onClick={onClose}>
+    <div className={`exo-overlay exo-overlay--bottom ${contained ? 'exo-overlay--contained' : ''}`} role="dialog" aria-modal="true">
+      <div className="exo-overlay__backdrop" onClick={onClose} />
+      <div className="exo-picker">
+        <div className="exo-picker__head">
+          <span className="exo-picker__title">{title}</span>
+          <button type="button" className="exo-picker__close" aria-label="关闭" onClick={onClose}>
             <CloseIcon size={18} />
           </button>
         </div>
-        <div className="sora-cascader__tabs">
+        <div className="exo-cascader__tabs">
           {tabs.map((t, idx) => (
             <button
               key={idx}
               type="button"
-              className={`sora-cascader__tab ${idx === safeLevel ? 'is-active' : ''}`}
+              className={`exo-cascader__tab ${idx === safeLevel ? 'is-active' : ''}`}
               onClick={() => setLevel(idx)}
             >
               {t.label}
             </button>
           ))}
         </div>
-        <div className="sora-cascader__list">
+        <div className="exo-cascader__list">
           {currentList.map((node) => {
             const selected = path[safeLevel] === node.value;
             return (
               <button
                 key={node.value}
                 type="button"
-                className={`sora-cascader__opt ${selected ? 'is-selected' : ''}`}
+                className={`exo-cascader__opt ${selected ? 'is-selected' : ''}`}
                 onClick={() => handlePick(node)}
               >
                 <span>{node.label}</span>
                 {selected ? (
-                  <CheckIcon size={15} color="var(--sora-color-primary)" />
+                  <CheckIcon size={15} color="var(--exo-color-primary)" />
                 ) : node.children?.length ? (
-                  <ChevronRightIcon size={14} color="var(--sora-text-tertiary)" />
+                  <ChevronRightIcon size={14} color="var(--exo-text-tertiary)" />
                 ) : null}
               </button>
             );
@@ -270,15 +270,15 @@ export const Picker: React.FC<PickerProps> = ({
 
   const isMulti = Boolean(columns && columns.length > 0);
   const panel = (
-    <div className={`sora-picker ${inline ? 'sora-picker--inline' : ''}`.trim()}>
-      <div className="sora-picker__head">
-        <button type="button" className="sora-picker__action" onClick={onClose}>
+    <div className={`exo-picker ${inline ? 'exo-picker--inline' : ''}`.trim()}>
+      <div className="exo-picker__head">
+        <button type="button" className="exo-picker__action" onClick={onClose}>
           取消
         </button>
-        <span className="sora-picker__title">{title}</span>
+        <span className="exo-picker__title">{title}</span>
         <button
           type="button"
-          className="sora-picker__action is-primary"
+          className="exo-picker__action is-primary"
           onClick={() => {
             if (isMulti) {
               onMultiConfirm?.(multiDraft);
@@ -292,14 +292,14 @@ export const Picker: React.FC<PickerProps> = ({
         </button>
       </div>
       {isMulti ? (
-        <div className="sora-datepicker__cols">
+        <div className="exo-datepicker__cols">
           {columns!.map((col, colIdx) => (
-            <div key={colIdx} className="sora-picker__wheel">
+            <div key={colIdx} className="exo-picker__wheel">
               {col.map((opt) => (
                 <button
                   key={opt.value}
                   type="button"
-                  className={`sora-picker__item ${multiDraft[colIdx] === opt.value ? 'is-selected' : ''}`}
+                  className={`exo-picker__item ${multiDraft[colIdx] === opt.value ? 'is-selected' : ''}`}
                   onClick={() => {
                     const next = [...multiDraft];
                     next[colIdx] = opt.value;
@@ -313,12 +313,12 @@ export const Picker: React.FC<PickerProps> = ({
           ))}
         </div>
       ) : (
-        <div className="sora-picker__wheel">
+        <div className="exo-picker__wheel">
           {options.map((opt) => (
             <button
               key={opt.value}
               type="button"
-              className={`sora-picker__item ${opt.value === draft ? 'is-selected' : ''}`}
+              className={`exo-picker__item ${opt.value === draft ? 'is-selected' : ''}`}
               onClick={() => setDraft(opt.value)}
             >
               {opt.label}
@@ -332,8 +332,8 @@ export const Picker: React.FC<PickerProps> = ({
   if (inline) return panel;
 
   return (
-    <div className={`sora-overlay sora-overlay--bottom ${contained ? 'sora-overlay--contained' : ''}`} role="dialog" aria-modal="true">
-      <div className="sora-overlay__backdrop" onClick={onClose} />
+    <div className={`exo-overlay exo-overlay--bottom ${contained ? 'exo-overlay--contained' : ''}`} role="dialog" aria-modal="true">
+      <div className="exo-overlay__backdrop" onClick={onClose} />
       {panel}
     </div>
   );
@@ -382,15 +382,15 @@ export const DatePicker: React.FC<DatePickerProps> = ({
   if (!open && !inline) return null;
 
   const panel = (
-    <div className={`sora-picker ${inline ? 'sora-picker--inline' : ''}`.trim()}>
-      <div className="sora-picker__head">
-        <button type="button" className="sora-picker__action" onClick={onClose}>
+    <div className={`exo-picker ${inline ? 'exo-picker--inline' : ''}`.trim()}>
+      <div className="exo-picker__head">
+        <button type="button" className="exo-picker__action" onClick={onClose}>
           取消
         </button>
-        <span className="sora-picker__title">{title}</span>
+        <span className="exo-picker__title">{title}</span>
         <button
           type="button"
-          className="sora-picker__action is-primary"
+          className="exo-picker__action is-primary"
           onClick={() => {
             onConfirm(draft);
             if (!inline) onClose();
@@ -399,39 +399,39 @@ export const DatePicker: React.FC<DatePickerProps> = ({
           确定
         </button>
       </div>
-      <div className="sora-datepicker__cols">
+      <div className="exo-datepicker__cols">
         {(mode === 'date' || mode === 'datetime') && (
           <>
-            <div className="sora-picker__wheel">
+            <div className="exo-picker__wheel">
               {YEARS.map((y) => (
                 <button
                   key={y}
                   type="button"
-                  className={`sora-picker__item ${draft[0] === y ? 'is-selected' : ''}`}
+                  className={`exo-picker__item ${draft[0] === y ? 'is-selected' : ''}`}
                   onClick={() => setDraft([y, draft[1], draft[2]])}
                 >
                   {y}年
                 </button>
               ))}
             </div>
-            <div className="sora-picker__wheel">
+            <div className="exo-picker__wheel">
               {MONTHS.map((m) => (
                 <button
                   key={m}
                   type="button"
-                  className={`sora-picker__item ${draft[1] === m ? 'is-selected' : ''}`}
+                  className={`exo-picker__item ${draft[1] === m ? 'is-selected' : ''}`}
                   onClick={() => setDraft([draft[0], m, draft[2]])}
                 >
                   {String(m).padStart(2, '0')}月
                 </button>
               ))}
             </div>
-            <div className="sora-picker__wheel">
+            <div className="exo-picker__wheel">
               {DAYS.map((d) => (
                 <button
                   key={d}
                   type="button"
-                  className={`sora-picker__item ${draft[2] === d ? 'is-selected' : ''}`}
+                  className={`exo-picker__item ${draft[2] === d ? 'is-selected' : ''}`}
                   onClick={() => setDraft([draft[0], draft[1], d])}
                 >
                   {String(d).padStart(2, '0')}日
@@ -442,24 +442,24 @@ export const DatePicker: React.FC<DatePickerProps> = ({
         )}
         {(mode === 'datetime' || mode === 'time' || mode === 'time12') && (
           <>
-            <div className="sora-picker__wheel">
+            <div className="exo-picker__wheel">
               {(mode === 'time12' ? HOURS12 : HOURS).map((h) => (
                 <button
                   key={h}
                   type="button"
-                  className={`sora-picker__item ${hour === h ? 'is-selected' : ''}`}
+                  className={`exo-picker__item ${hour === h ? 'is-selected' : ''}`}
                   onClick={() => setHour(h)}
                 >
                   {String(h).padStart(2, '0')}时
                 </button>
               ))}
             </div>
-            <div className="sora-picker__wheel">
+            <div className="exo-picker__wheel">
               {MINS.map((m) => (
                 <button
                   key={m}
                   type="button"
-                  className={`sora-picker__item ${min === m ? 'is-selected' : ''}`}
+                  className={`exo-picker__item ${min === m ? 'is-selected' : ''}`}
                   onClick={() => setMin(m)}
                 >
                   {String(m).padStart(2, '0')}分
@@ -469,7 +469,7 @@ export const DatePicker: React.FC<DatePickerProps> = ({
           </>
         )}
         {mode === 'time12' && (
-          <div className="sora-picker__wheel">
+          <div className="exo-picker__wheel">
             {([
               ['am', '上午'],
               ['pm', '下午'],
@@ -477,7 +477,7 @@ export const DatePicker: React.FC<DatePickerProps> = ({
               <button
                 key={k}
                 type="button"
-                className={`sora-picker__item ${meridiem === k ? 'is-selected' : ''}`}
+                className={`exo-picker__item ${meridiem === k ? 'is-selected' : ''}`}
                 onClick={() => setMeridiem(k)}
               >
                 {label}
@@ -492,8 +492,8 @@ export const DatePicker: React.FC<DatePickerProps> = ({
   if (inline) return panel;
 
   return (
-    <div className={`sora-overlay sora-overlay--bottom ${contained ? 'sora-overlay--contained' : ''}`} role="dialog" aria-modal="true">
-      <div className="sora-overlay__backdrop" onClick={onClose} />
+    <div className={`exo-overlay exo-overlay--bottom ${contained ? 'exo-overlay--contained' : ''}`} role="dialog" aria-modal="true">
+      <div className="exo-overlay__backdrop" onClick={onClose} />
       {panel}
     </div>
   );
@@ -535,35 +535,35 @@ export const Upload: React.FC<UploadProps> = ({
   onAdd,
   onRemove,
 }) => (
-  <div className="sora-upload">
+  <div className="exo-upload">
     {files.map((f) => {
       const status = f.status ?? 'done';
       return (
         <div
           key={f.id}
-          className={`sora-upload__item is-${status}`}
+          className={`exo-upload__item is-${status}`}
           style={status === 'done' ? { background: f.color } : undefined}
         >
           {status === 'loading' ? (
-            <div className="sora-upload__state">
-              <span className="sora-upload__spinner" />
+            <div className="exo-upload__state">
+              <span className="exo-upload__spinner" />
               <span>Loading</span>
             </div>
           ) : status === 'error' ? (
-            <div className="sora-upload__state is-error">
+            <div className="exo-upload__state is-error">
               <span>加载失败</span>
             </div>
           ) : status === 'placeholder' ? (
-            <div className="sora-upload__state">
+            <div className="exo-upload__state">
               <span>占位图</span>
             </div>
           ) : (
-            <span className="sora-upload__name">{f.label}</span>
+            <span className="exo-upload__name">{f.label}</span>
           )}
           {status === 'done' && (
             <button
               type="button"
-              className="sora-upload__remove"
+              className="exo-upload__remove"
               aria-label="删除"
               onClick={() => onRemove(f.id)}
             >
@@ -574,7 +574,7 @@ export const Upload: React.FC<UploadProps> = ({
       );
     })}
     {files.length < maxCount && (
-      <button type="button" className="sora-upload__add" onClick={onAdd}>
+      <button type="button" className="exo-upload__add" onClick={onAdd}>
         {addIcon === 'camera' ? <CameraSvg /> : <AddIcon size={22} />}
         <span>{addIcon === 'camera' ? '拍照' : '上传'}</span>
       </button>
@@ -604,19 +604,19 @@ export const Popover: React.FC<PopoverProps> = ({
   theme = 'dark',
   children,
 }) => (
-  <div className="sora-popover-wrap">
+  <div className="exo-popover-wrap">
     <div onClick={() => onOpenChange(!open)}>{children}</div>
     {open && (
-      <div className={`sora-popover sora-popover--${theme}`} role="menu">
-        <span className="sora-popover__arrow" />
+      <div className={`exo-popover exo-popover--${theme}`} role="menu">
+        <span className="exo-popover__arrow" />
         {content ? (
-          <div className="sora-popover__text">{content}</div>
+          <div className="exo-popover__text">{content}</div>
         ) : (
           actions.map((a) => (
             <button
               key={a.key}
               type="button"
-              className="sora-popover__item"
+              className="exo-popover__item"
               onClick={() => {
                 onSelect?.(a.key);
                 onOpenChange(false);

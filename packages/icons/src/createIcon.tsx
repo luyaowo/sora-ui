@@ -1,20 +1,20 @@
 import * as React from 'react';
 
-export interface SoraIconProps extends React.SVGProps<SVGSVGElement> {
+export interface ExoraIconProps extends React.SVGProps<SVGSVGElement> {
   size?: number | string;
   color?: string;
 }
 
-export type SoraIconComponent = React.ForwardRefExoticComponent<
-  SoraIconProps & React.RefAttributes<SVGSVGElement>
+export type ExoraIconComponent = React.ForwardRefExoticComponent<
+  ExoraIconProps & React.RefAttributes<SVGSVGElement>
 >;
 
 export function createIcon(
   displayName: string,
   viewBox: string,
   innerHtml: string
-): SoraIconComponent {
-  const Icon = React.forwardRef<SVGSVGElement, SoraIconProps>(
+): ExoraIconComponent {
+  const Icon = React.forwardRef<SVGSVGElement, ExoraIconProps>(
     ({ size = 24, color = 'currentColor', style, ...props }, ref) => (
       <svg
         ref={ref}

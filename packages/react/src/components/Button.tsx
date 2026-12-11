@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { LoadingIcon } from '@sora-ui/icons';
+import { LoadingIcon } from '@exora-ui/icons';
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'primary' | 'secondary' | 'outline' | 'ghost' | 'danger';
@@ -27,11 +27,11 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     ref
   ) => {
     const classes = [
-      'sora-btn',
-      `sora-btn--${variant}`,
-      `sora-btn--${size}`,
-      pill ? 'sora-btn--pill' : '',
-      block ? 'sora-btn--block' : '',
+      'exo-btn',
+      `exo-btn--${variant}`,
+      `exo-btn--${size}`,
+      pill ? 'exo-btn--pill' : '',
+      block ? 'exo-btn--block' : '',
       className,
     ]
       .filter(Boolean)
@@ -45,7 +45,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         className={classes}
         {...props}
       >
-        {loading ? <LoadingIcon size={size === 'sm' ? 16 : 18} className="sora-spin" /> : icon}
+        {loading ? <LoadingIcon size={size === 'sm' ? 16 : 18} className="exo-spin" /> : icon}
         {children}
       </button>
     );

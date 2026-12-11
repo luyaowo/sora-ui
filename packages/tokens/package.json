@@ -1,8 +1,20 @@
 {
-  "name": "@sora-ui/tokens",
+  "name": "@exora-ui/tokens",
   "version": "0.1.0",
   "type": "module",
-  "description": "Design tokens for Sora UI (CSS Variables & TypeScript constants)",
+  "description": "CSS variables and TypeScript design tokens for Exora UI.",
+  "keywords": [
+    "exora-ui",
+    "design-tokens",
+    "css-variables",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luyaowo/exora-ui.git",
+    "directory": "packages/tokens"
+  },
+  "homepage": "https://github.com/luyaowo/exora-ui",
   "main": "./src/index.ts",
   "exports": {
     ".": "./src/index.ts",

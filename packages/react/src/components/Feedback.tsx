@@ -4,7 +4,7 @@ import {
   AlertCircleIcon,
   AttentionCircleIcon,
   LoadingIcon,
-} from '@sora-ui/icons';
+} from '@exora-ui/icons';
 
 /* --------------------------------------------------------------------------
  * Dialog (supports standard, single-action, vertical actions, input, illustration, primary CTA)
@@ -48,18 +48,18 @@ export const Dialog: React.FC<DialogProps> = ({
 }) => {
   if (!open) return null;
   return (
-    <div className={`sora-overlay ${contained ? 'sora-overlay--contained' : ''}`} role="dialog" aria-modal="true">
-      <div className="sora-overlay__backdrop" onClick={onCancel} />
-      <div className="sora-dialog">
-        <div className="sora-dialog__body">
+    <div className={`exo-overlay ${contained ? 'exo-overlay--contained' : ''}`} role="dialog" aria-modal="true">
+      <div className="exo-overlay__backdrop" onClick={onCancel} />
+      <div className="exo-dialog">
+        <div className="exo-dialog__body">
           {illustrationSrc && (
-            <img className="sora-dialog__illus" src={illustrationSrc} alt="" width={60} height={60} />
+            <img className="exo-dialog__illus" src={illustrationSrc} alt="" width={60} height={60} />
           )}
-          {title && <div className="sora-dialog__title">{title}</div>}
-          {content && <div className="sora-dialog__content">{content}</div>}
+          {title && <div className="exo-dialog__title">{title}</div>}
+          {content && <div className="exo-dialog__content">{content}</div>}
           {inputPlaceholder && (
             <input
-              className="sora-dialog__input"
+              className="exo-dialog__input"
               value={inputValue}
               placeholder={inputPlaceholder}
               onChange={(e) => onInputChange?.(e.target.value)}
@@ -68,30 +68,30 @@ export const Dialog: React.FC<DialogProps> = ({
         </div>
 
         {buttonLayout === 'cta' ? (
-          <div className="sora-dialog__cta-wrap">
-            <button type="button" className="sora-btn sora-btn--primary sora-btn--md sora-btn--pill sora-btn--block" onClick={onConfirm}>
+          <div className="exo-dialog__cta-wrap">
+            <button type="button" className="exo-btn exo-btn--primary exo-btn--md exo-btn--pill exo-btn--block" onClick={onConfirm}>
               {confirmText}
             </button>
             {cancelText && (
-              <button type="button" className="sora-dialog__sublink" onClick={onCancel}>
+              <button type="button" className="exo-dialog__sublink" onClick={onCancel}>
                 {cancelText}
               </button>
             )}
           </div>
         ) : (
-          <div className={`sora-dialog__actions ${buttonLayout === 'vertical' ? 'is-vertical' : ''}`}>
+          <div className={`exo-dialog__actions ${buttonLayout === 'vertical' ? 'is-vertical' : ''}`}>
             {buttonLayout === 'vertical' ? (
               <>
-                <button type="button" className={`sora-dialog__btn ${danger ? 'is-danger' : 'is-primary'}`} onClick={onConfirm}>
+                <button type="button" className={`exo-dialog__btn ${danger ? 'is-danger' : 'is-primary'}`} onClick={onConfirm}>
                   {confirmText}
                 </button>
                 {extraActionText && (
-                  <button type="button" className="sora-dialog__btn is-primary" onClick={onExtraAction}>
+                  <button type="button" className="exo-dialog__btn is-primary" onClick={onExtraAction}>
                     {extraActionText}
                   </button>
                 )}
                 {cancelText && (
-                  <button type="button" className="sora-dialog__btn" onClick={onCancel}>
+                  <button type="button" className="exo-dialog__btn" onClick={onCancel}>
                     {cancelText}
                   </button>
                 )}
@@ -99,13 +99,13 @@ export const Dialog: React.FC<DialogProps> = ({
             ) : (
               <>
                 {cancelText && (
-                  <button type="button" className="sora-dialog__btn" onClick={onCancel}>
+                  <button type="button" className="exo-dialog__btn" onClick={onCancel}>
                     {cancelText}
                   </button>
                 )}
                 <button
                   type="button"
-                  className={`sora-dialog__btn ${danger ? 'is-danger' : 'is-primary'}`}
+                  className={`exo-dialog__btn ${danger ? 'is-danger' : 'is-primary'}`}
                   onClick={onConfirm}
                 >
                   {confirmText}
@@ -152,31 +152,31 @@ export const ActionSheet: React.FC<ActionSheetProps> = ({
 }) => {
   if (!open) return null;
   return (
-    <div className={`sora-overlay sora-overlay--bottom ${contained ? 'sora-overlay--contained' : ''}`} role="dialog" aria-modal="true">
-      <div className="sora-overlay__backdrop" onClick={onClose} />
-      <div className="sora-sheet">
-        {title && <div className="sora-sheet__title">{title}</div>}
-        <div className="sora-sheet__list">
+    <div className={`exo-overlay exo-overlay--bottom ${contained ? 'exo-overlay--contained' : ''}`} role="dialog" aria-modal="true">
+      <div className="exo-overlay__backdrop" onClick={onClose} />
+      <div className="exo-sheet">
+        {title && <div className="exo-sheet__title">{title}</div>}
+        <div className="exo-sheet__list">
           {actions.map((act) => (
             <button
               key={act.key}
               type="button"
               disabled={act.disabled}
-              className={`sora-sheet__item ${act.danger ? 'is-danger' : ''} ${act.icon ? 'has-icon' : ''}`}
+              className={`exo-sheet__item ${act.danger ? 'is-danger' : ''} ${act.icon ? 'has-icon' : ''}`}
               onClick={() => {
                 onSelect(act.key);
                 onClose();
               }}
             >
-              <span className="sora-sheet__row">
+              <span className="exo-sheet__row">
                 {act.icon}
                 <span>{act.label}</span>
               </span>
-              {act.description && <span className="sora-sheet__desc">{act.description}</span>}
+              {act.description && <span className="exo-sheet__desc">{act.description}</span>}
             </button>
           ))}
         </div>
-        <button type="button" className="sora-sheet__cancel" onClick={onClose}>
+        <button type="button" className="exo-sheet__cancel" onClick={onClose}>
           {cancelText}
         </button>
       </div>
@@ -215,29 +215,29 @@ export const ShareSheet: React.FC<ShareSheetProps> = ({
 }) => {
   if (!open) return null;
   return (
-    <div className={`sora-overlay sora-overlay--bottom ${contained ? 'sora-overlay--contained' : ''}`} role="dialog" aria-modal="true">
-      <div className="sora-overlay__backdrop" onClick={onClose} />
-      <div className="sora-sheet">
-        {title && <div className="sora-sheet__title">{title}</div>}
-        <div className="sora-share__grid">
+    <div className={`exo-overlay exo-overlay--bottom ${contained ? 'exo-overlay--contained' : ''}`} role="dialog" aria-modal="true">
+      <div className="exo-overlay__backdrop" onClick={onClose} />
+      <div className="exo-sheet">
+        {title && <div className="exo-sheet__title">{title}</div>}
+        <div className="exo-share__grid">
           {options.map((opt) => (
             <button
               key={opt.key}
               type="button"
-              className="sora-share__item"
+              className="exo-share__item"
               onClick={() => {
                 onSelect(opt.key);
                 onClose();
               }}
             >
-              <span className="sora-share__circle" style={{ background: opt.bg ?? 'var(--sora-surface-subtle)' }}>
+              <span className="exo-share__circle" style={{ background: opt.bg ?? 'var(--exo-surface-subtle)' }}>
                 {opt.icon}
               </span>
-              <span className="sora-share__label">{opt.label}</span>
+              <span className="exo-share__label">{opt.label}</span>
             </button>
           ))}
         </div>
-        <button type="button" className="sora-sheet__cancel" onClick={onClose}>
+        <button type="button" className="exo-sheet__cancel" onClick={onClose}>
           {cancelText}
         </button>
       </div>
@@ -266,12 +266,12 @@ export const Toast: React.FC<ToastProps> = ({
   if (!open) return null;
   const iconSize = layout === 'vertical' ? 28 : 18;
   return (
-    <div className={`sora-toast-wrap ${contained ? 'sora-toast-wrap--contained' : ''}`} role="status">
-      <div className={`sora-toast ${layout === 'vertical' ? 'sora-toast--vertical' : ''}`}>
+    <div className={`exo-toast-wrap ${contained ? 'exo-toast-wrap--contained' : ''}`} role="status">
+      <div className={`exo-toast ${layout === 'vertical' ? 'exo-toast--vertical' : ''}`}>
         {type === 'success' && <SuccessCircleIcon size={iconSize} color="#45D6BA" />}
         {type === 'warning' && <AttentionCircleIcon size={iconSize} color="#F7C359" />}
         {type === 'danger' && <AlertCircleIcon size={iconSize} color="#FF7363" />}
-        {type === 'loading' && <LoadingIcon size={iconSize} color="#FFFFFF" className="sora-spin" />}
+        {type === 'loading' && <LoadingIcon size={iconSize} color="#FFFFFF" className="exo-spin" />}
         <span>{message}</span>
       </div>
     </div>

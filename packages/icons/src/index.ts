@@ -1,3 +1,3 @@
-export { createIcon, type SoraIconProps, type SoraIconComponent } from './createIcon';
+export { createIcon, type ExoraIconProps, type ExoraIconComponent } from './createIcon';
 export * from './icons';
-export { iconMeta, type SoraIconMeta } from './meta';
+export { iconMeta, type ExoraIconMeta } from './meta';

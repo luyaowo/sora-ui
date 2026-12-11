@@ -1,16 +1,29 @@
 {
-  "name": "@sora-ui/react",
+  "name": "@exora-ui/react",
   "version": "0.1.0",
   "type": "module",
-  "description": "Mobile-first React components for Sora UI",
+  "description": "Mobile-first React components with cosmic empty states for Exora UI.",
+  "keywords": [
+    "exora-ui",
+    "react",
+    "mobile-ui",
+    "components",
+    "empty-states"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luyaowo/exora-ui.git",
+    "directory": "packages/react"
+  },
+  "homepage": "https://github.com/luyaowo/exora-ui",
   "main": "./src/index.ts",
   "exports": {
     ".": "./src/index.ts",
-    "./css": "./src/styles/sora.css"
+    "./css": "./src/styles/exora.css"
   },
   "dependencies": {
-    "@sora-ui/icons": "*",
-    "@sora-ui/tokens": "*"
+    "@exora-ui/icons": "*",
+    "@exora-ui/tokens": "*"
   },
   "peerDependencies": {
     "react": ">=18",

@@ -6,7 +6,7 @@ import {
   AddIcon,
   ChevronRightIcon,
   CheckIcon,
-} from '@sora-ui/icons';
+} from '@exora-ui/icons';
 
 /* --------------------------------------------------------------------------
  * Primitives (100% vector, unified 48px specimen scale)
@@ -274,7 +274,7 @@ export const IconGuidelines: React.FC = () => {
           title="网格与气质"
           lead="所有图标在 48 × 48 网格内绘制（常用派生尺寸 16 / 24 / 32 / 48px），遵循简洁、一致、隐喻三条原则。"
         >
-          <Rule title="图标气质" body="同一套图形仅改变转角与端点处理，气质便截然不同。Sora 选择棱角风格，兼顾专业感与亲和力。" />
+          <Rule title="图标气质" body="同一套图形仅改变转角与端点处理，气质便截然不同。Exora UI 选择棱角风格，兼顾专业感与亲和力。" />
           <Plate>
             <div className="spec-styles">
               {[
@@ -290,7 +290,7 @@ export const IconGuidelines: React.FC = () => {
                   </div>
                   <div className="spec-style__name">
                     {s.name}
-                    {s.pick && <span className="spec-pill">Sora</span>}
+                    {s.pick && <span className="spec-pill">Exora UI</span>}
                   </div>
                   <div className="spec-style__desc">{s.desc}</div>
                 </div>
@@ -435,7 +435,7 @@ export const IconGuidelines: React.FC = () => {
               <div className="spec-type-sample" style={{ fontSize: 17, lineHeight: '24px', fontWeight: 500 }}>
                 <Home2Icon size={24} />
                 个人中心
-                <ChevronRightIcon size={20} style={{ marginLeft: 'auto', color: 'var(--sora-text-tertiary)' }} />
+                <ChevronRightIcon size={20} style={{ marginLeft: 'auto', color: 'var(--exo-text-tertiary)' }} />
               </div>
             </div>
           </Plate>

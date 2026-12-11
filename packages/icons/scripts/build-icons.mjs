@@ -71,7 +71,7 @@ function cleanSvg(raw, slug) {
 
   // Namespace referenced IDs so multiple icons on the same page never collide
   for (const refId of referencedIds) {
-    const safeId = `sora-${slug}-${refId.replace(/[^a-zA-Z0-9_-]/g, '_')}`;
+    const safeId = `exo-${slug}-${refId.replace(/[^a-zA-Z0-9_-]/g, '_')}`;
     const escaped = refId.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     inner = inner
       .replace(new RegExp(`id="${escaped}"`, 'g'), `id="${safeId}"`)
@@ -81,7 +81,7 @@ function cleanSvg(raw, slug) {
 
   // Strip unreferenced id attributes
   inner = inner.replace(/\s+id="([^"]+)"/g, (full, idVal) => {
-    return idVal.startsWith(`sora-${slug}-`) ? full : '';
+    return idVal.startsWith(`exo-${slug}-`) ? full : '';
   });
 
   // Normalize monochrome ink colors to currentColor
@@ -166,7 +166,7 @@ for (const item of manifest) {
 
 // Generate src/icons.tsx
 const iconLines = [
-  `import { createIcon, type SoraIconComponent } from './createIcon';`,
+  `import { createIcon, type ExoraIconComponent } from './createIcon';`,
   ``,
 ];
 for (const e of entries) {
@@ -175,7 +175,7 @@ for (const e of entries) {
   );
 }
 iconLines.push(``);
-iconLines.push(`export const iconMap: Record<string, SoraIconComponent> = {`);
+iconLines.push(`export const iconMap: Record<string, ExoraIconComponent> = {`);
 for (const e of entries) {
   iconLines.push(`  ${JSON.stringify(e.name)}: ${e.componentName},`);
 }
@@ -191,21 +191,21 @@ const metaData = entries.map(({ name, componentName, category, svg }) => ({
   category,
   svg,
 }));
-const metaContent = `export interface SoraIconMeta {
+const metaContent = `export interface ExoraIconMeta {
   name: string;
   componentName: string;
   category: string;
   svg: string;
 }
 
-export const iconMeta: SoraIconMeta[] = ${JSON.stringify(metaData, null, 2)};
+export const iconMeta: ExoraIconMeta[] = ${JSON.stringify(metaData, null, 2)};
 `;
 fs.writeFileSync(path.join(outSrcDir, 'meta.ts'), metaContent, 'utf8');
 
 // Generate src/index.ts
-const indexContent = `export { createIcon, type SoraIconProps, type SoraIconComponent } from './createIcon';
+const indexContent = `export { createIcon, type ExoraIconProps, type ExoraIconComponent } from './createIcon';
 export * from './icons';
-export { iconMeta, type SoraIconMeta } from './meta';
+export { iconMeta, type ExoraIconMeta } from './meta';
 `;
 fs.writeFileSync(path.join(outSrcDir, 'index.ts'), indexContent, 'utf8');
 

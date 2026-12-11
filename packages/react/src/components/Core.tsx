@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { CloseCircleIcon, ChevronRightIcon } from '@sora-ui/icons';
+import { CloseCircleIcon, ChevronRightIcon } from '@exora-ui/icons';
 
 export interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
   tone?: 'brand' | 'success' | 'warning' | 'danger' | 'neutral';
@@ -18,29 +18,29 @@ export const Badge: React.FC<BadgeProps> = ({
   // Anchored corner badge wrapping an icon/avatar
   if (children && (dot || count !== undefined)) {
     return (
-      <span className={`sora-badge-anchor ${className}`.trim()} {...props}>
+      <span className={`exo-badge-anchor ${className}`.trim()} {...props}>
         {children}
         {dot ? (
-          <span className="sora-badge-dot" />
+          <span className="exo-badge-dot" />
         ) : (
-          <span className="sora-badge-bubble">{count}</span>
+          <span className="exo-badge-bubble">{count}</span>
         )}
       </span>
     );
   }
   // Standalone red dot or numeric pill (e.g. inside ListItem)
   if (!children && dot) {
-    return <span className={`sora-badge-dot is-inline ${className}`.trim()} {...props} />;
+    return <span className={`exo-badge-dot is-inline ${className}`.trim()} {...props} />;
   }
   if (!children && count !== undefined) {
     return (
-      <span className={`sora-badge-bubble is-inline ${className}`.trim()} {...props}>
+      <span className={`exo-badge-bubble is-inline ${className}`.trim()} {...props}>
         {count}
       </span>
     );
   }
   return (
-    <span className={`sora-badge sora-badge--${tone} ${className}`.trim()} {...props}>
+    <span className={`exo-badge exo-badge--${tone} ${className}`.trim()} {...props}>
       {children}
     </span>
   );
@@ -55,7 +55,7 @@ export const Chip: React.FC<ChipProps> = ({ selected = false, icon, className = 
   <button
     type="button"
     aria-pressed={selected}
-    className={`sora-chip ${selected ? 'sora-chip--selected' : ''} ${className}`.trim()}
+    className={`exo-chip ${selected ? 'exo-chip--selected' : ''} ${className}`.trim()}
     {...props}
   >
     {icon}
@@ -86,12 +86,12 @@ export const Switch: React.FC<SwitchProps> = ({
     aria-checked={checked}
     aria-label={ariaLabel}
     disabled={disabled || loading}
-    className={`sora-switch ${loading ? 'is-loading' : ''}`.trim()}
+    className={`exo-switch ${loading ? 'is-loading' : ''}`.trim()}
     style={checked && color ? { background: color } : undefined}
     onClick={() => onChange(!checked)}
   >
-    <span className="sora-switch__thumb">
-      {loading && <span className="sora-switch__spinner" />}
+    <span className="exo-switch__thumb">
+      {loading && <span className="exo-switch__spinner" />}
     </span>
   </button>
 );
@@ -108,7 +108,7 @@ export interface TabsProps {
 }
 
 export const Tabs: React.FC<TabsProps> = ({ options, value, onChange }) => (
-  <div className="sora-tabs" role="tablist">
+  <div className="exo-tabs" role="tablist">
     {options.map((opt) => {
       const active = opt.value === value;
       return (
@@ -117,7 +117,7 @@ export const Tabs: React.FC<TabsProps> = ({ options, value, onChange }) => (
           type="button"
           role="tab"
           aria-selected={active}
-          className={`sora-tabs__item ${active ? 'sora-tabs__item--active' : ''}`.trim()}
+          className={`exo-tabs__item ${active ? 'exo-tabs__item--active' : ''}`.trim()}
           onClick={() => onChange(opt.value)}
         >
           {opt.label}
@@ -146,11 +146,11 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   cancelText = '取消',
   onCancel,
 }) => (
-  <div className="sora-search-wrap">
-    <div className="sora-search">
+  <div className="exo-search-wrap">
+    <div className="exo-search">
       {icon}
       <input
-        className="sora-search__input"
+        className="exo-search__input"
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
@@ -158,7 +158,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
       {value && (
         <button
           type="button"
-          className="sora-search__clear"
+          className="exo-search__clear"
           aria-label="清空"
           onClick={() => onChange('')}
         >
@@ -169,7 +169,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
     {showCancel && (
       <button
         type="button"
-        className="sora-search__cancel"
+        className="exo-search__cancel"
         onClick={() => {
           onChange('');
           onCancel?.();
@@ -182,7 +182,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
 );
 
 export const Card: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({ className = '', ...props }) => (
-  <div className={`sora-card ${className}`.trim()} {...props} />
+  <div className={`exo-card ${className}`.trim()} {...props} />
 );
 
 export interface ListItemProps {
@@ -195,7 +195,7 @@ export interface ListItemProps {
 }
 
 export const List: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <div className="sora-list">{children}</div>
+  <div className="exo-list">{children}</div>
 );
 
 export const ListItem: React.FC<ListItemProps> = ({
@@ -208,17 +208,17 @@ export const ListItem: React.FC<ListItemProps> = ({
 }) => (
   <button
     type="button"
-    className={`sora-list__item ${description ? 'is-multiline' : ''}`.trim()}
+    className={`exo-list__item ${description ? 'is-multiline' : ''}`.trim()}
     onClick={onClick}
   >
-    <span className="sora-list__left">
+    <span className="exo-list__left">
       {icon}
-      <span className="sora-list__titles">
-        <span className="sora-list__title">{title}</span>
-        {description && <span className="sora-list__desc">{description}</span>}
+      <span className="exo-list__titles">
+        <span className="exo-list__title">{title}</span>
+        {description && <span className="exo-list__desc">{description}</span>}
       </span>
     </span>
-    <span className="sora-list__right">
+    <span className="exo-list__right">
       {extra}
       {arrow && <ChevronRightIcon size={16} />}
     </span>

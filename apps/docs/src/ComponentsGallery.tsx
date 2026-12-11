@@ -18,7 +18,7 @@ import {
   UserCircleIcon,
   UserIcon,
   VipIcon,
-} from '@sora-ui/icons';
+} from '@exora-ui/icons';
 import {
   ActionSheet,
   Avatar,
@@ -61,7 +61,7 @@ import {
   Textarea,
   Toast,
   Upload,
-} from '@sora-ui/react';
+} from '@exora-ui/react';
 
 type CompId =
   | 'button'
@@ -149,8 +149,8 @@ const DOCS: Record<CompId, CompDoc> = {
     title: 'Button 按钮',
     subtitle: 'Mobile Touch Targets',
     desc: '按移动端触控热区校准三种高度（Large 48px / Medium 40px / Small 32px），内置按压缩放与 Loading 旋转态。',
-    code: `import { Button } from '@sora-ui/react';
-import { AddIcon } from '@sora-ui/icons';
+    code: `import { Button } from '@exora-ui/react';
+import { AddIcon } from '@exora-ui/icons';
 
 <Button variant="primary" size="lg" block icon={<AddIcon size={18} />}>
   确认提交
@@ -403,7 +403,7 @@ import { AddIcon } from '@sora-ui/icons';
 <Switch checked loading onChange={() => {}} />`,
     props: [
       { name: 'checked / onChange', desc: '开关受控状态', type: 'boolean / (v: boolean) => void' },
-      { name: 'color', desc: '开启态自定义背景色', type: 'string', def: 'var(--sora-color-primary)' },
+      { name: 'color', desc: '开启态自定义背景色', type: 'string', def: 'var(--exo-color-primary)' },
       { name: 'loading', desc: '滑块内显示加载指示器', type: 'boolean', def: 'false' },
     ],
   },
@@ -722,7 +722,7 @@ import { AddIcon } from '@sora-ui/icons';
   action={<Button size="sm" pill>重置筛选</Button>}
 />`,
     props: [
-      { name: 'variant', desc: '13 种内置通用矢量插画', type: "'data' | 'search' | 'network' | 'content' | 'history' | ...", def: "'data'" },
+      { name: 'variant', desc: '20 套内置缺省页插画', type: "'data' | 'search' | 'network' | 'content' | 'history' | ...", def: "'data'" },
       { name: 'title / description', desc: '覆盖默认主副提示文案', type: 'string', def: '按 variant 自动匹配' },
       { name: 'action', desc: '底部引导按钮', type: 'ReactNode', def: '-' },
     ],
@@ -737,7 +737,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
   const [chips, setChips] = useState<string[]>(['Design Tokens', 'Icons']);
   const [tab, setTab] = useState('all');
   const [tabBar, setTabBar] = useState('home');
-  const [nameVal, setNameVal] = useState('Sora Designer');
+  const [nameVal, setNameVal] = useState('Exora Designer');
   const [errVal, setErrVal] = useState('abc');
   const [bioVal, setBioVal] = useState('一套面向移动端的开源设计系统。');
   const [searchVal, setSearchVal] = useState('');
@@ -759,7 +759,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
   const [radioCheck, setRadioCheck] = useState('r1');
   const [ck3, setCk3] = useState(true);
   const [swGreen, setSwGreen] = useState(true);
-  const [inBasic, setInBasic] = useState('Sora Design');
+  const [inBasic, setInBasic] = useState('Exora Design');
   const [inCode, setInCode] = useState('');
   const [inCount, setInCount] = useState('这是带字数统计的文本');
   const [inPrice, setInPrice] = useState('128.00');
@@ -1352,7 +1352,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
             <NavBar
               title="标题"
               right={
-                <button type="button" className="sora-navbar__icon-btn" aria-label="收藏">
+                <button type="button" className="exo-navbar__icon-btn" aria-label="收藏">
                   <Star2Icon size={18} />
                 </button>
               }
@@ -1361,7 +1361,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
               title="标题"
               leftIcon="close"
               right={
-                <button type="button" className="sora-navbar__icon-btn" aria-label="收藏">
+                <button type="button" className="exo-navbar__icon-btn" aria-label="收藏">
                   <Star2Icon size={18} />
                 </button>
               }
@@ -1369,7 +1369,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
             <NavBar
               title="标题"
               right={
-                <button type="button" className="sora-navbar__action">
+                <button type="button" className="exo-navbar__action">
                   文本
                 </button>
               }
@@ -1377,7 +1377,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
             <NavBar
               title="标题"
               right={
-                <button type="button" className="sora-navbar__action">
+                <button type="button" className="exo-navbar__action">
                   <ShareIcon size={15} />
                   <span>分享</span>
                 </button>
@@ -1387,10 +1387,10 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
               title="标题"
               right={
                 <>
-                  <button type="button" className="sora-navbar__icon-btn" aria-label="收藏">
+                  <button type="button" className="exo-navbar__icon-btn" aria-label="收藏">
                     <Star2Icon size={18} />
                   </button>
-                  <button type="button" className="sora-navbar__icon-btn" aria-label="分享">
+                  <button type="button" className="exo-navbar__icon-btn" aria-label="分享">
                     <ShareIcon size={18} />
                   </button>
                 </>
@@ -1417,8 +1417,8 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                         cursor: 'pointer',
                         fontSize: 14,
                         fontWeight: navSubTab === it.value ? 600 : 400,
-                        color: navSubTab === it.value ? 'var(--sora-color-primary)' : 'var(--sora-text-tertiary)',
-                        borderBottom: navSubTab === it.value ? '2px solid var(--sora-color-primary)' : '2px solid transparent',
+                        color: navSubTab === it.value ? 'var(--exo-color-primary)' : 'var(--exo-text-tertiary)',
+                        borderBottom: navSubTab === it.value ? '2px solid var(--exo-color-primary)' : '2px solid transparent',
                         paddingBottom: 2,
                       }}
                     >
@@ -1428,7 +1428,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                 </div>
               }
               right={
-                <button type="button" className="sora-navbar__icon-btn" aria-label="收藏">
+                <button type="button" className="exo-navbar__icon-btn" aria-label="收藏">
                   <Star2Icon size={18} />
                 </button>
               }
@@ -1436,20 +1436,20 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
 
             <div className="sim-label" style={{ padding: '6px 4px 0' }}>自定义导航栏</div>
             <NavBar
-              user={{ name: 'Sora 设计师', subtitle: 'UX / Design System', avatarText: 'S' }}
+              user={{ name: 'Exora 设计师', subtitle: 'UX / Design System', avatarText: 'E' }}
               right={
                 <>
-                  <button type="button" className="sora-navbar__icon-btn" aria-label="收藏">
+                  <button type="button" className="exo-navbar__icon-btn" aria-label="收藏">
                     <Star2Icon size={18} />
                   </button>
-                  <button type="button" className="sora-navbar__icon-btn" aria-label="更多">
+                  <button type="button" className="exo-navbar__icon-btn" aria-label="更多">
                     <More2Icon size={18} />
                   </button>
                 </>
               }
             />
             <NavBar
-              user={{ name: 'Sora 设计师', badge: 'Pro', avatarText: 'S', avatarColor: '#1FCCAA' }}
+              user={{ name: 'Exora 设计师', badge: 'Pro', avatarText: 'E', avatarColor: '#1FCCAA' }}
               right={
                 <>
                   <Button
@@ -1460,7 +1460,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                   >
                     {navFollowed ? '已关注' : '+ 关注'}
                   </Button>
-                  <button type="button" className="sora-navbar__icon-btn" aria-label="更多">
+                  <button type="button" className="exo-navbar__icon-btn" aria-label="更多">
                     <More2Icon size={18} />
                   </button>
                 </>
@@ -1471,7 +1471,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
             <NavBar
               title="标题"
               right={
-                <button type="button" className="sora-navbar__icon-btn" aria-label="收藏">
+                <button type="button" className="exo-navbar__icon-btn" aria-label="收藏">
                   <Star2Icon size={18} />
                 </button>
               }
@@ -1491,7 +1491,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
               title="标题"
               leftIcon="none"
               right={
-                <button type="button" className="sora-navbar__icon-btn" aria-label="收藏">
+                <button type="button" className="exo-navbar__icon-btn" aria-label="收藏">
                   <Star2Icon size={18} />
                 </button>
               }
@@ -1555,7 +1555,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                 value={navTabsVal}
                 onChange={setNavTabsVal}
                 left={<Avatar name="S" size="sm" />}
-                right={<Star2Icon size={18} color="var(--sora-text-secondary)" />}
+                right={<Star2Icon size={18} color="var(--exo-text-secondary)" />}
                 options={[
                   { value: 'sub', label: '订阅' },
                   { value: 'rec', label: '推荐' },
@@ -1733,7 +1733,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                 suffix={
                   <button
                     type="button"
-                    style={{ border: 'none', background: 'transparent', color: 'var(--sora-color-primary)', fontSize: 12, cursor: 'pointer', flexShrink: 0 }}
+                    style={{ border: 'none', background: 'transparent', color: 'var(--exo-color-primary)', fontSize: 12, cursor: 'pointer', flexShrink: 0 }}
                     onClick={() => triggerToast('info', '验证码已发送')}
                   >
                     获取验证码
@@ -1748,7 +1748,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                 value=""
                 onChange={() => {}}
                 placeholder="右侧附说明图标"
-                suffix={<QuestionCircleIcon size={16} color="var(--sora-text-tertiary)" />}
+                suffix={<QuestionCircleIcon size={16} color="var(--exo-text-tertiary)" />}
               />
               <Input layout="horizontal" label="错误提示" required value={errVal} onChange={setErrVal} error="请输入正确的格式内容" />
             </Card>
@@ -1859,8 +1859,8 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
 
             <div className="sim-label" style={{ padding: '4px 4px 0' }}>图标列表 & 头像列表</div>
             <List>
-              <ListItem title="图标列表项" icon={<Star2Icon size={18} color="var(--sora-color-primary)" />} />
-              <ListItem title="系统设置" icon={<SettingsIcon size={18} color="var(--sora-text-secondary)" />} arrow={false} />
+              <ListItem title="图标列表项" icon={<Star2Icon size={18} color="var(--exo-color-primary)" />} />
+              <ListItem title="系统设置" icon={<SettingsIcon size={18} color="var(--exo-text-secondary)" />} arrow={false} />
               <ListItem title="林清禾" icon={<Avatar name="林" size="sm" shape="circle" color="#3072F6" />} extra="在线" />
               <ListItem title="设计系统小组" icon={<Avatar name="S" size="sm" shape="rounded" color="#1FCCAA" />} />
             </List>
@@ -1874,7 +1874,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
               <ListItem
                 title="带图标多行"
                 description="支持图标与双行文字顶部对齐"
-                icon={<Star2Icon size={18} color="var(--sora-color-warning)" />}
+                icon={<Star2Icon size={18} color="var(--exo-color-warning)" />}
               />
               <ListItem
                 title="带头像多行"
@@ -1913,7 +1913,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                   <span style={{ fontSize: 15, fontWeight: 600 }}>林清禾</span>
                   <Tag tone="brand" variant="soft">资深交互</Tag>
                 </div>
-                <div style={{ fontSize: 12, color: 'var(--sora-text-secondary)', lineHeight: 1.5 }}>
+                <div style={{ fontSize: 12, color: 'var(--exo-text-secondary)', lineHeight: 1.5 }}>
                   专注移动端设计系统与组件规范，主导多套跨端 Design Tokens 落地。
                 </div>
               </div>
@@ -1924,7 +1924,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                 display: 'flex',
                 gap: 12,
                 alignItems: 'center',
-                background: 'var(--sora-color-primary)',
+                background: 'var(--exo-color-primary)',
                 color: '#ffffff',
               }}
             >
@@ -1987,7 +1987,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
             <Card style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
               <div style={{ flex: 1 }}>
                 <div style={{ fontSize: 15, fontWeight: 600, marginBottom: 4 }}>设计规范走查</div>
-                <div style={{ fontSize: 12, color: 'var(--sora-text-secondary)', lineHeight: 1.5, marginBottom: 10 }}>
+                <div style={{ fontSize: 12, color: 'var(--exo-text-secondary)', lineHeight: 1.5, marginBottom: 10 }}>
                   一键核对页面间距、字号层级与色彩对比度。
                 </div>
                 <Button size="sm" pill variant="primary">去检查</Button>
@@ -2013,7 +2013,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                     <span style={{ fontSize: 15, fontWeight: 600 }}>陆知行</span>
                     <Tag tone="success" variant="soft">开源作者</Tag>
                   </div>
-                  <div style={{ fontSize: 12, color: 'var(--sora-text-tertiary)', marginTop: 2 }}>
+                  <div style={{ fontSize: 12, color: 'var(--exo-text-tertiary)', marginTop: 2 }}>
                     设计工程 · 杭州 · 已维护 12 个组件包
                   </div>
                 </div>
@@ -2023,13 +2023,13 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                   display: 'flex',
                   justifyContent: 'space-between',
                   paddingTop: 10,
-                  borderTop: '1px solid var(--sora-border-subtle)',
+                  borderTop: '1px solid var(--exo-border-subtle)',
                   fontSize: 12,
-                  color: 'var(--sora-text-secondary)',
+                  color: 'var(--exo-text-secondary)',
                 }}
               >
-                <span>作品集评分 <strong style={{ color: 'var(--sora-color-warning)' }}>4.9</strong></span>
-                <span>累计下载 <strong style={{ color: 'var(--sora-color-primary)' }}>12.4k</strong></span>
+                <span>作品集评分 <strong style={{ color: 'var(--exo-color-warning)' }}>4.9</strong></span>
+                <span>累计下载 <strong style={{ color: 'var(--exo-color-primary)' }}>12.4k</strong></span>
               </div>
             </Card>
 
@@ -2040,12 +2040,12 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
                 ['订单编号', '202612100849'],
                 ['创建时间', '2026-12-10 18:20'],
                 ['商品总额', '¥299.00'],
-                ['优惠抵扣', '-¥30.00', 'var(--sora-color-warning)'],
-                ['实付金额', '¥269.00', 'var(--sora-color-primary)'],
+                ['优惠抵扣', '-¥30.00', 'var(--exo-color-warning)'],
+                ['实付金额', '¥269.00', 'var(--exo-color-primary)'],
               ].map(([k, v, color]) => (
                 <div key={k} style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13 }}>
-                  <span style={{ color: 'var(--sora-text-tertiary)' }}>{k}</span>
-                  <span className="typo-mono" style={{ color: color ?? 'var(--sora-text-primary)', fontWeight: color ? 600 : 400 }}>
+                  <span style={{ color: 'var(--exo-text-tertiary)' }}>{k}</span>
+                  <span className="typo-mono" style={{ color: color ?? 'var(--exo-text-primary)', fontWeight: color ? 600 : 400 }}>
                     {v}
                   </span>
                 </div>
@@ -2088,7 +2088,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
             <NoticeBar tone="warning" wrap>
               多行换行通告栏：当通知文案较长时，开启 wrap 属性自动折行完整展示所有内容。
             </NoticeBar>
-            <NoticeBar tone="brand">品牌色：Sora UI v0.1 现已支持暗黑模式变量。</NoticeBar>
+            <NoticeBar tone="brand">品牌色：Exora UI v0.1 现已支持暗黑模式变量。</NoticeBar>
             <NoticeBar tone="success">成功色：图标包 200 枚矢量图标同步完成。</NoticeBar>
             <NoticeBar tone="danger">错误色：当前网络不稳定，请稍后重试。</NoticeBar>
           </div>
@@ -2335,7 +2335,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
           </div>
           {doc.props.map((p) => (
             <div key={p.name} className="comp-props-row">
-              <span className="typo-mono" style={{ color: 'var(--sora-color-primary)', fontWeight: 500 }}>{p.name}</span>
+              <span className="typo-mono" style={{ color: 'var(--exo-color-primary)', fontWeight: 500 }}>{p.name}</span>
               <span>{p.desc}</span>
               <span className="typo-mono">{p.type}</span>
               <span className="typo-mono">{p.def ?? '-'}</span>
@@ -2407,9 +2407,9 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
           </span>
         </div>
         {active !== 'navbar' && (
-          <div className="sora-navbar">
+          <div className="exo-navbar">
             <ChevronLeftIcon size={20} />
-            <span className="sora-navbar__title">{doc.title.split(' ')[0]}</span>
+            <span className="exo-navbar__title">{doc.title.split(' ')[0]}</span>
             <MoreIcon size={20} />
           </div>
         )}
@@ -2417,7 +2417,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
         <div className="phone-body">{renderSimulatorBody()}</div>
 
         {active !== 'tabbar' && (
-          <div className="sora-tabbar">
+          <div className="exo-tabbar">
             {[
               { id: 'home', label: '首页', Icon: Home2Icon },
               { id: 'notify', label: '动态', Icon: AlertIcon },
@@ -2426,7 +2426,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
               <button
                 key={id}
                 type="button"
-                className={`sora-tabbar__item ${tabBar === id ? 'sora-tabbar__item--active' : ''}`}
+                className={`exo-tabbar__item ${tabBar === id ? 'exo-tabbar__item--active' : ''}`}
                 onClick={() => setTabBar(id)}
               >
                 <Icon size={20} />
@@ -2515,7 +2515,7 @@ export const ComponentsGallery: React.FC<{ onCopy: (text: string, label: string)
         <Overlay open={overlayOpen} contained opacity={overlayOpacity} onClick={() => setOverlayOpen(false)}>
           <Card style={{ width: 220, textAlign: 'center' }}>
             <div style={{ fontSize: 14, fontWeight: 600, marginBottom: 6 }}>Overlay · {overlayOpacity}</div>
-            <div style={{ fontSize: 12, color: 'var(--sora-text-secondary)', marginBottom: 12 }}>点击任意遮罩区域关闭</div>
+            <div style={{ fontSize: 12, color: 'var(--exo-text-secondary)', marginBottom: 12 }}>点击任意遮罩区域关闭</div>
             <Button size="sm" onClick={() => setOverlayOpen(false)}>关闭</Button>
           </Card>
         </Overlay>

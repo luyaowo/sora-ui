@@ -2,13 +2,13 @@ import React, { useMemo, useState, useEffect } from 'react';
 import {
   iconMeta,
   iconMap,
-} from '@sora-ui/icons';
+} from '@exora-ui/icons';
 import {
   Badge,
   Chip,
   Tabs,
   SearchBar,
-} from '@sora-ui/react';
+} from '@exora-ui/react';
 import { IconGuidelines } from './IconGuidelines';
 import { TypographyGuidelines } from './TypographyGuidelines';
 import { LayoutGuidelines } from './LayoutGuidelines';
@@ -17,7 +17,7 @@ import { ComponentsGallery } from './ComponentsGallery';
 
 type SectionKey = 'components' | 'icons' | 'color' | 'foundations';
 
-const GITHUB_URL = 'https://github.com/Luyaowo/sora-ui';
+const GITHUB_URL = 'https://github.com/luyaowo/exora-ui';
 
 const CAT_LABELS: Record<string, string> = {
   all: '全部',
@@ -133,8 +133,8 @@ export const App: React.FC = () => {
       <header className="docs-header">
         <div className="docs-header__inner">
           <div className="docs-brand">
-            <span className="docs-brand__mark">S</span>
-            <span>Sora UI</span>
+            <img className="docs-brand__mark" src="logo.svg" width="30" height="30" alt="" />
+            <span>Exora UI</span>
             <Badge tone="brand">v0.1</Badge>
           </div>
 
@@ -201,7 +201,7 @@ export const App: React.FC = () => {
             <div className="docs-hero docs-hero--split">
               <div>
                 <div className="docs-hero__eyebrow">VECTOR ICONOGRAPHY · 48×48 GRID · CURRENTCOLOR</div>
-                <h1>Sora Icons ({iconMeta.length})</h1>
+                <h1>Exora UI Icons ({iconMeta.length})</h1>
                 <p>
                   从 Sketch 48×48 规范画板无损导出并归一为 <code>currentColor</code>，点击任意图标即可复制 React 组件代码。
                 </p>
@@ -244,7 +244,7 @@ export const App: React.FC = () => {
 
                   <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
                     {[
-                      ['currentColor', 'var(--sora-text-primary)'],
+                      ['currentColor', 'var(--exo-text-primary)'],
                       ['#3072F6', '#3072F6'],
                       ['#1FCCAA', '#1FCCAA'],
                       ['#FF4E3A', '#FF4E3A'],
@@ -259,7 +259,7 @@ export const App: React.FC = () => {
                           width: 22,
                           height: 22,
                           borderRadius: '50%',
-                          border: iconColor === val ? '2px solid var(--sora-color-primary)' : '1px solid var(--sora-border-default)',
+                          border: iconColor === val ? '2px solid var(--exo-color-primary)' : '1px solid var(--exo-border-default)',
                           background: swatch,
                           cursor: 'pointer',
                         }}
@@ -352,13 +352,15 @@ export const App: React.FC = () => {
       <footer className="docs-footer">
         <div className="docs-footer__inner">
           <div className="docs-footer__pkgs">
-            <code>@sora-ui/tokens</code>
+            <code>@exora-ui/tokens</code>
             <span>·</span>
-            <code>@sora-ui/icons</code>
+            <code>@exora-ui/icons</code>
             <span>·</span>
-            <code>@sora-ui/react</code>
+            <code>@exora-ui/react</code>
           </div>
           <div className="docs-footer__meta">
+            <span>Exora UI © 2026 Luyao Fan</span>
+            <span>·</span>
             <span>MIT License</span>
             <span>·</span>
             <a href="https://luyao.studio" target="_blank" rel="noreferrer">luyao.studio</a>

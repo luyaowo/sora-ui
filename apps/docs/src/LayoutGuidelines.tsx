@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { radiusScale } from '@sora-ui/tokens';
+import { radiusScale } from '@exora-ui/tokens';
 
 const TOC = [
   { id: 'layout-spacing', no: '01', label: '空间系统' },

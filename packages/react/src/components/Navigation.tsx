@@ -4,7 +4,7 @@ import {
   ChevronDownIcon,
   ChevronLeftIcon,
   CloseIcon,
-} from '@sora-ui/icons';
+} from '@exora-ui/icons';
 import type { CascaderNode } from './Extended';
 
 /* --------------------------------------------------------------------------
@@ -49,7 +49,7 @@ export const NavBar: React.FC<NavBarProps> = ({
     return (
       <button
         type="button"
-        className="sora-navbar__icon-btn"
+        className="exo-navbar__icon-btn"
         aria-label={leftIcon === 'close' ? '关闭' : '返回'}
         onClick={onLeftClick}
       >
@@ -59,39 +59,39 @@ export const NavBar: React.FC<NavBarProps> = ({
   };
 
   return (
-    <div className={`sora-navbar-wrap ${bordered ? 'is-bordered' : ''} ${className}`.trim()}>
-      <div className="sora-navbar">
-        <div className="sora-navbar__left">
+    <div className={`exo-navbar-wrap ${bordered ? 'is-bordered' : ''} ${className}`.trim()}>
+      <div className="exo-navbar">
+        <div className="exo-navbar__left">
           {renderLeftIcon()}
           {user && (
-            <div className="sora-navbar__user">
+            <div className="exo-navbar__user">
               <span
-                className="sora-navbar__avatar"
-                style={{ background: user.avatarColor ?? 'var(--sora-color-primary)' }}
+                className="exo-navbar__avatar"
+                style={{ background: user.avatarColor ?? 'var(--exo-color-primary)' }}
               >
                 {user.avatarText ?? user.name.slice(0, 1)}
               </span>
-              <div className="sora-navbar__user-meta">
-                <div className="sora-navbar__user-row">
-                  <span className="sora-navbar__user-name">{user.name}</span>
-                  {user.badge && <span className="sora-navbar__user-badge">{user.badge}</span>}
+              <div className="exo-navbar__user-meta">
+                <div className="exo-navbar__user-row">
+                  <span className="exo-navbar__user-name">{user.name}</span>
+                  {user.badge && <span className="exo-navbar__user-badge">{user.badge}</span>}
                 </div>
-                {user.subtitle && <span className="sora-navbar__user-sub">{user.subtitle}</span>}
+                {user.subtitle && <span className="exo-navbar__user-sub">{user.subtitle}</span>}
               </div>
             </div>
           )}
         </div>
 
         {!user && (
-          <div className="sora-navbar__center">
-            {center ?? <span className="sora-navbar__title">{title}</span>}
+          <div className="exo-navbar__center">
+            {center ?? <span className="exo-navbar__title">{title}</span>}
           </div>
         )}
 
-        <div className="sora-navbar__right">{right}</div>
+        <div className="exo-navbar__right">{right}</div>
       </div>
 
-      {bottom && <div className="sora-navbar__bottom">{bottom}</div>}
+      {bottom && <div className="exo-navbar__bottom">{bottom}</div>}
     </div>
   );
 };
@@ -115,7 +115,7 @@ export interface TabBarProps {
 }
 
 export const TabBar: React.FC<TabBarProps> = ({ items, value, onChange, className = '' }) => (
-  <div className={`sora-tabbar ${className}`.trim()} role="tablist">
+  <div className={`exo-tabbar ${className}`.trim()} role="tablist">
     {items.map((item) => {
       const active = item.key === value;
       return (
@@ -124,14 +124,14 @@ export const TabBar: React.FC<TabBarProps> = ({ items, value, onChange, classNam
           type="button"
           role="tab"
           aria-selected={active}
-          className={`sora-tabbar__item ${active ? 'sora-tabbar__item--active' : ''}`.trim()}
+          className={`exo-tabbar__item ${active ? 'exo-tabbar__item--active' : ''}`.trim()}
           onClick={() => onChange(item.key)}
         >
-          <span className="sora-tabbar__icon-wrap">
+          <span className="exo-tabbar__icon-wrap">
             {active && item.activeIcon ? item.activeIcon : item.icon}
-            {item.badge === true && <span className="sora-tabbar__dot" />}
+            {item.badge === true && <span className="exo-tabbar__dot" />}
             {typeof item.badge === 'number' && item.badge > 0 && (
-              <span className="sora-tabbar__count">{item.badge > 99 ? '99+' : item.badge}</span>
+              <span className="exo-tabbar__count">{item.badge > 99 ? '99+' : item.badge}</span>
             )}
           </span>
           <span>{item.label}</span>
@@ -174,7 +174,7 @@ export const Tabs: React.FC<TabsProps> = ({
 }) => {
   if (variant === 'segmented') {
     return (
-      <div className={`sora-tabs ${className}`.trim()} role="tablist">
+      <div className={`exo-tabs ${className}`.trim()} role="tablist">
         {options.map((opt) => {
           const active = opt.value === value;
           return (
@@ -183,7 +183,7 @@ export const Tabs: React.FC<TabsProps> = ({
               type="button"
               role="tab"
               aria-selected={active}
-              className={`sora-tabs__item ${active ? 'sora-tabs__item--active' : ''}`.trim()}
+              className={`exo-tabs__item ${active ? 'exo-tabs__item--active' : ''}`.trim()}
               onClick={() => onChange(opt.value)}
             >
               {opt.label}
@@ -196,9 +196,9 @@ export const Tabs: React.FC<TabsProps> = ({
 
   if (variant === 'nav') {
     return (
-      <div className={`sora-navtabs ${className}`.trim()}>
-        {left && <div className="sora-navtabs__side">{left}</div>}
-        <div className="sora-navtabs__list" role="tablist">
+      <div className={`exo-navtabs ${className}`.trim()}>
+        {left && <div className="exo-navtabs__side">{left}</div>}
+        <div className="exo-navtabs__list" role="tablist">
           {options.map((opt) => {
             const active = opt.value === value;
             return (
@@ -207,7 +207,7 @@ export const Tabs: React.FC<TabsProps> = ({
                 type="button"
                 role="tab"
                 aria-selected={active}
-                className={`sora-navtabs__item ${active ? `is-active is-tone-${activeTone}` : ''}`.trim()}
+                className={`exo-navtabs__item ${active ? `is-active is-tone-${activeTone}` : ''}`.trim()}
                 onClick={() => onChange(opt.value)}
               >
                 {opt.label}
@@ -215,14 +215,14 @@ export const Tabs: React.FC<TabsProps> = ({
             );
           })}
         </div>
-        {right && <div className="sora-navtabs__side sora-navtabs__side--right">{right}</div>}
+        {right && <div className="exo-navtabs__side exo-navtabs__side--right">{right}</div>}
       </div>
     );
   }
 
   return (
     <div
-      className={`sora-linetabs ${scrollable ? 'is-scrollable' : ''} ${className}`.trim()}
+      className={`exo-linetabs ${scrollable ? 'is-scrollable' : ''} ${className}`.trim()}
       role="tablist"
     >
       {options.map((opt) => {
@@ -233,11 +233,11 @@ export const Tabs: React.FC<TabsProps> = ({
             type="button"
             role="tab"
             aria-selected={active}
-            className={`sora-linetabs__item ${active ? 'is-active' : ''}`.trim()}
+            className={`exo-linetabs__item ${active ? 'is-active' : ''}`.trim()}
             onClick={() => onChange(opt.value)}
           >
             <span>{opt.label}</span>
-            {active && <span className="sora-linetabs__bar" />}
+            {active && <span className="exo-linetabs__bar" />}
           </button>
         );
       })}
@@ -336,35 +336,35 @@ export const DropdownMenu: React.FC<DropdownMenuProps> = ({ items, defaultOpenKe
   const activeMode = activeItem?.mode ?? 'list';
 
   return (
-    <div className="sora-dropdown">
-      <div className="sora-dropdown__bar">
+    <div className="exo-dropdown">
+      <div className="exo-dropdown__bar">
         {items.map((it) => {
           const isOpen = it.key === openKey;
           return (
             <button
               key={it.key}
               type="button"
-              className={`sora-dropdown__trigger ${isOpen ? 'is-open' : ''}`}
+              className={`exo-dropdown__trigger ${isOpen ? 'is-open' : ''}`}
               onClick={() => openItem(it)}
             >
               <span>{getTriggerLabel(it)}</span>
-              <ChevronDownIcon size={14} className="sora-dropdown__arrow" />
+              <ChevronDownIcon size={14} className="exo-dropdown__arrow" />
             </button>
           );
         })}
       </div>
 
       {activeItem && (
-        <div className="sora-dropdown__panel">
+        <div className="exo-dropdown__panel">
           {activeMode === 'tags' || activeMode === 'tags-outline' ? (
-            <div className="sora-dropdown__tags">
+            <div className="exo-dropdown__tags">
               {activeItem.options.map((opt) => {
                 const selected = isSelected(opt.value);
                 return (
                   <button
                     key={opt.value}
                     type="button"
-                    className={`sora-dropdown__tag ${selected ? 'is-selected' : ''} ${activeMode === 'tags-outline' ? 'is-outline' : ''}`.trim()}
+                    className={`exo-dropdown__tag ${selected ? 'is-selected' : ''} ${activeMode === 'tags-outline' ? 'is-outline' : ''}`.trim()}
                     onClick={() => handleOptionClick(activeItem, opt.value)}
                   >
                     {opt.label}
@@ -379,28 +379,28 @@ export const DropdownMenu: React.FC<DropdownMenuProps> = ({ items, defaultOpenKe
                 <button
                   key={opt.value}
                   type="button"
-                  className={`sora-dropdown__option ${selected ? 'is-selected' : ''}`}
+                  className={`exo-dropdown__option ${selected ? 'is-selected' : ''}`}
                   onClick={() => handleOptionClick(activeItem, opt.value)}
                 >
                   <span>{opt.label}</span>
-                  {selected && <CheckIcon size={15} color="var(--sora-color-primary)" />}
+                  {selected && <CheckIcon size={15} color="var(--exo-color-primary)" />}
                 </button>
               );
             })
           )}
 
           {activeMode !== 'list' && (
-            <div className="sora-dropdown__footer">
+            <div className="exo-dropdown__footer">
               <button
                 type="button"
-                className="sora-dropdown__btn-reset"
+                className="exo-dropdown__btn-reset"
                 onClick={() => handleReset(activeItem)}
               >
                 重置
               </button>
               <button
                 type="button"
-                className="sora-dropdown__btn-confirm"
+                className="exo-dropdown__btn-confirm"
                 onClick={() => handleConfirm(activeItem)}
               >
                 确定
@@ -461,8 +461,8 @@ export const CascaderMenu: React.FC<CascaderMenuProps> = ({
   let cursor: CascaderNode[] | undefined = options;
   for (let level = 0; level < depth; level++) {
     columns.push(cursor ?? []);
-    const selectedVal = draft[level] ?? cursor?.[0]?.value;
-    const hit = cursor?.find((n) => n.value === selectedVal) ?? cursor?.[0];
+    const selectedVal: string | undefined = draft[level] ?? cursor?.[0]?.value;
+    const hit: CascaderNode | undefined = cursor?.find((n) => n.value === selectedVal) ?? cursor?.[0];
     cursor = hit?.children;
   }
 
@@ -481,7 +481,7 @@ export const CascaderMenu: React.FC<CascaderMenuProps> = ({
     const labels: string[] = [];
     let cur: CascaderNode[] | undefined = options;
     for (const v of path) {
-      const hit = cur?.find((n) => n.value === v);
+      const hit: CascaderNode | undefined = cur?.find((n) => n.value === v);
       if (hit) {
         labels.push(hit.label);
         cur = hit.children;
@@ -507,24 +507,24 @@ export const CascaderMenu: React.FC<CascaderMenuProps> = ({
   };
 
   return (
-    <div className="sora-cascadermenu">
-      <div className="sora-dropdown__bar">
+    <div className="exo-cascadermenu">
+      <div className="exo-dropdown__bar">
         {triggers.map((t, idx) => (
           <button
             key={idx}
             type="button"
-            className={`sora-dropdown__trigger ${open && idx === 0 ? 'is-open' : ''}`}
+            className={`exo-dropdown__trigger ${open && idx === 0 ? 'is-open' : ''}`}
             onClick={() => setOpen((v) => !v)}
           >
             <span>{t}</span>
-            <ChevronDownIcon size={14} className="sora-dropdown__arrow" />
+            <ChevronDownIcon size={14} className="exo-dropdown__arrow" />
           </button>
         ))}
       </div>
 
       {open && (
-        <div className="sora-cascadermenu__panel">
-          <div className="sora-cascadermenu__cols">
+        <div className="exo-cascadermenu__panel">
+          <div className="exo-cascadermenu__cols">
             {columns.map((col, level) => {
               const isLast = level === depth - 1;
               const widthStyle = columnWidths?.[level]
@@ -533,7 +533,7 @@ export const CascaderMenu: React.FC<CascaderMenuProps> = ({
               return (
                 <div
                   key={level}
-                  className={`sora-cascadermenu__col sora-cascadermenu__col--${level} ${isLast ? 'is-last' : ''}`}
+                  className={`exo-cascadermenu__col exo-cascadermenu__col--${level} ${isLast ? 'is-last' : ''}`}
                   style={widthStyle}
                 >
                   {col.map((node) => {
@@ -542,11 +542,11 @@ export const CascaderMenu: React.FC<CascaderMenuProps> = ({
                       <button
                         key={node.value}
                         type="button"
-                        className={`sora-cascadermenu__item ${selected ? 'is-selected' : ''}`}
+                        className={`exo-cascadermenu__item ${selected ? 'is-selected' : ''}`}
                         onClick={() => handleSelect(level, node)}
                       >
-                        <span className="sora-cascadermenu__label">{node.label}</span>
-                        {isLast && selected && <CheckIcon size={14} color="var(--sora-color-primary)" />}
+                        <span className="exo-cascadermenu__label">{node.label}</span>
+                        {isLast && selected && <CheckIcon size={14} color="var(--exo-color-primary)" />}
                       </button>
                     );
                   })}
@@ -555,12 +555,12 @@ export const CascaderMenu: React.FC<CascaderMenuProps> = ({
             })}
           </div>
 
-          <div className="sora-cascadermenu__footer">
-            <button type="button" className="sora-cascadermenu__reset" onClick={handleReset}>
+          <div className="exo-cascadermenu__footer">
+            <button type="button" className="exo-cascadermenu__reset" onClick={handleReset}>
               <ResetSvg />
               <span>重置</span>
             </button>
-            <button type="button" className="sora-cascadermenu__confirm" onClick={handleConfirm}>
+            <button type="button" className="exo-cascadermenu__confirm" onClick={handleConfirm}>
               确定
             </button>
           </div>

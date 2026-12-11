@@ -1,8 +1,20 @@
 {
-  "name": "@sora-ui/icons",
+  "name": "@exora-ui/icons",
   "version": "0.1.0",
   "type": "module",
-  "description": "Clean SVG & React icon library for Sora UI",
+  "description": "SVG and React icons for Exora UI.",
+  "keywords": [
+    "exora-ui",
+    "react",
+    "icons",
+    "svg"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luyaowo/exora-ui.git",
+    "directory": "packages/icons"
+  },
+  "homepage": "https://github.com/luyaowo/exora-ui",
   "main": "./src/index.ts",
   "exports": {
     ".": "./src/index.ts",

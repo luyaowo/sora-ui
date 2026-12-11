@@ -1,7 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import '@sora-ui/tokens/css';
-import '@sora-ui/react/css';
+import '@exora-ui/tokens/css';
+import '@exora-ui/react/css';
 import './styles.css';
 import { App } from './App';
 

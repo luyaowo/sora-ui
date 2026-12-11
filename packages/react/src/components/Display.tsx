@@ -6,7 +6,7 @@ import {
   CheckIcon,
   UserCircleIcon,
   SearchIcon,
-} from '@sora-ui/icons';
+} from '@exora-ui/icons';
 
 /* --------------------------------------------------------------------------
  * Divider
@@ -17,8 +17,8 @@ export interface DividerProps {
 }
 
 export const Divider: React.FC<DividerProps> = ({ label, dashed = false }) => (
-  <div className={`sora-divider ${dashed ? 'sora-divider--dashed' : ''}`} role="separator">
-    {label && <span className="sora-divider__label">{label}</span>}
+  <div className={`exo-divider ${dashed ? 'exo-divider--dashed' : ''}`} role="separator">
+    {label && <span className="exo-divider__label">{label}</span>}
   </div>
 );
 
@@ -40,10 +40,10 @@ export const Tag: React.FC<TagProps> = ({
   onClose,
   children,
 }) => (
-  <span className={`sora-tag sora-tag--${tone} sora-tag--${variant}`}>
+  <span className={`exo-tag exo-tag--${tone} exo-tag--${variant}`}>
     <span>{children}</span>
     {closable && (
-      <button type="button" className="sora-tag__close" aria-label="移除" onClick={onClose}>
+      <button type="button" className="exo-tag__close" aria-label="移除" onClick={onClose}>
         <CloseIcon size={12} />
       </button>
     )}
@@ -72,7 +72,7 @@ export const Avatar: React.FC<AvatarProps> = ({
   const iconSize = size === 'xs' ? 14 : size === 'sm' ? 18 : size === 'lg' ? 28 : size === 'xl' ? 34 : 22;
   return (
     <span
-      className={`sora-avatar sora-avatar--${size} sora-avatar--${shape}`}
+      className={`exo-avatar exo-avatar--${size} exo-avatar--${shape}`}
       style={color ? { background: color, color: '#ffffff' } : undefined}
     >
       {src ? (
@@ -113,15 +113,15 @@ export const NoticeBar: React.FC<NoticeBarProps> = ({
   children,
 }) => (
   <div
-    className={`sora-notice sora-notice--${tone} ${align === 'center' ? 'is-center' : ''} ${wrap ? 'is-wrap' : ''}`.trim()}
+    className={`exo-notice exo-notice--${tone} ${align === 'center' ? 'is-center' : ''} ${wrap ? 'is-wrap' : ''}`.trim()}
     role="status"
   >
     {showIcon && <AlertCircleIcon size={16} />}
-    <span className="sora-notice__text">{children}</span>
+    <span className="exo-notice__text">{children}</span>
     {action}
     {arrow && <ChevronRightIcon size={15} />}
     {closable && (
-      <button type="button" className="sora-notice__close" aria-label="关闭通知" onClick={onClose}>
+      <button type="button" className="exo-notice__close" aria-label="关闭通知" onClick={onClose}>
         <CloseIcon size={14} />
       </button>
     )}
@@ -149,15 +149,15 @@ export const Steps: React.FC<StepsProps> = ({
   direction = 'horizontal',
   status = 'process',
 }) => (
-  <div className={`sora-steps sora-steps--${direction}`}>
+  <div className={`exo-steps exo-steps--${direction}`}>
     {items.map((item, idx) => {
       const isCurrent = idx === current;
       const state =
         idx < current ? 'done' : isCurrent ? (status === 'error' ? 'error' : 'active') : 'wait';
       return (
-        <div key={item.title} className={`sora-step sora-step--${state}`}>
-          <div className="sora-step__head">
-            <span className="sora-step__dot">
+        <div key={item.title} className={`exo-step exo-step--${state}`}>
+          <div className="exo-step__head">
+            <span className="exo-step__dot">
               {state === 'done' ? (
                 <CheckIcon size={12} color="#ffffff" />
               ) : state === 'error' ? (
@@ -166,11 +166,11 @@ export const Steps: React.FC<StepsProps> = ({
                 idx + 1
               )}
             </span>
-            {idx < items.length - 1 && <span className="sora-step__line" />}
+            {idx < items.length - 1 && <span className="exo-step__line" />}
           </div>
-          <div className="sora-step__body">
-            <div className="sora-step__title">{item.title}</div>
-            {item.description && <div className="sora-step__desc">{item.description}</div>}
+          <div className="exo-step__body">
+            <div className="exo-step__title">{item.title}</div>
+            {item.description && <div className="exo-step__desc">{item.description}</div>}
           </div>
         </div>
       );
@@ -244,15 +244,15 @@ export const Empty: React.FC<EmptyProps> = ({
   const fallback = EMPTY_DEFAULTS[variant];
   const src = imageSrc ?? `empty-states/${variant}.svg`;
   return (
-    <div className="sora-empty">
-      <div className="sora-empty__art" aria-hidden="true">
+    <div className="exo-empty">
+      <div className="exo-empty__art" aria-hidden="true">
         <img src={src} alt={title ?? fallback.title} width={128} height={128} />
       </div>
-      <div className="sora-empty__title">{title ?? fallback.title}</div>
+      <div className="exo-empty__title">{title ?? fallback.title}</div>
       {(description ?? fallback.description) && (
-        <div className="sora-empty__desc">{description ?? fallback.description}</div>
+        <div className="exo-empty__desc">{description ?? fallback.description}</div>
       )}
-      {action && <div className="sora-empty__action">{action}</div>}
+      {action && <div className="exo-empty__action">{action}</div>}
     </div>
   );
 };
@@ -302,19 +302,19 @@ export const Result: React.FC<ResultProps> = ({
 }) => {
   const def = RESULT_DEFAULTS[illustration];
   return (
-    <div className="sora-empty">
+    <div className="exo-empty">
       <div
-        className="sora-empty__art"
+        className="exo-empty__art"
         style={{ width: def.size, height: def.size }}
         aria-hidden="true"
       >
         <img src={`illustrations/${illustration}.svg`} alt={title ?? def.title} width={def.size} height={def.size} />
       </div>
-      <div className="sora-empty__title">{title ?? def.title}</div>
+      <div className="exo-empty__title">{title ?? def.title}</div>
       {(description ?? def.description) && (
-        <div className="sora-empty__desc">{description ?? def.description}</div>
+        <div className="exo-empty__desc">{description ?? def.description}</div>
       )}
-      {action && <div className="sora-empty__action">{action}</div>}
+      {action && <div className="exo-empty__action">{action}</div>}
     </div>
   );
 };

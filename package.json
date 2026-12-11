@@ -1,14 +1,27 @@
 {
-  "name": "sora-ui",
+  "name": "exora-ui",
   "private": true,
-  "description": "Sora UI — A mobile-first open-source design system, icon library, and React component kit.",
+  "description": "A lightweight React mobile UI library with built-in cosmic empty states.",
+  "keywords": [
+    "exora-ui",
+    "react",
+    "mobile-ui",
+    "component-library",
+    "design-system",
+    "empty-states"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luyaowo/exora-ui.git"
+  },
+  "homepage": "https://github.com/luyaowo/exora-ui",
   "workspaces": [
     "packages/*",
     "apps/*"
   ],
   "scripts": {
-    "dev": "npm run dev --workspace=@sora-ui/docs",
-    "build": "npm run build --workspace=@sora-ui/docs",
+    "dev": "npm run dev --workspace=@exora-ui/docs",
+    "build": "npm run build --workspace=@exora-ui/docs",
     "icons:build": "node packages/icons/scripts/build-icons.mjs"
   },
   "engines": {

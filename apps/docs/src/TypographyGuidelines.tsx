@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { typographyScale } from '@sora-ui/tokens';
+import { typographyScale } from '@exora-ui/tokens';
 
 const TOC = [
   { id: 'typo-scale', no: '01', label: '字体与字阶' },
@@ -26,8 +26,8 @@ const CJK_RULES: { title: string; examples: { ok: boolean; text: string }[] }[] 
   {
     title: '中文字符与英文字符之间加半角空格',
     examples: [
-      { ok: true, text: 'Sora UI 基于 React 与 CSS Variables 构建。' },
-      { ok: false, text: 'Sora UI基于React与CSS Variables构建。' },
+      { ok: true, text: 'Exora UI 基于 React 与 CSS Variables 构建。' },
+      { ok: false, text: 'Exora UI基于React与CSS Variables构建。' },
     ],
   },
   {

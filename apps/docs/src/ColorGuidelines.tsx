@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { colorPalettes, neutralColors } from '@sora-ui/tokens';
+import { colorPalettes, neutralColors } from '@exora-ui/tokens';
 
 const TOC = [
   { id: 'color-hue', no: '01', label: '色环推演' },
@@ -17,12 +17,12 @@ const HUE_RELATIONS = [
 ];
 
 const SEMANTIC_PAIRS = [
-  { token: '--sora-color-primary', role: '品牌主色 / 激活态', light: '#3072F6', dark: '#588CF5' },
-  { token: '--sora-color-success', role: '成功 / 正向反馈', light: '#1FCCAA', dark: '#45D6BA' },
-  { token: '--sora-color-warning', role: '提醒 / 警示横幅', light: '#FF8201', dark: '#FF9B33' },
-  { token: '--sora-color-danger', role: '危险 / 报错校验', light: '#FF4E3A', dark: '#FF7363' },
-  { token: '--sora-surface-page', role: '移动端页面底色', light: '#F5F5F5', dark: '#111214' },
-  { token: '--sora-surface-card', role: '卡片与浮层表面', light: '#FFFFFF', dark: '#1B1D21' },
+  { token: '--exo-color-primary', role: '品牌主色 / 激活态', light: '#3072F6', dark: '#588CF5' },
+  { token: '--exo-color-success', role: '成功 / 正向反馈', light: '#1FCCAA', dark: '#45D6BA' },
+  { token: '--exo-color-warning', role: '提醒 / 警示横幅', light: '#FF8201', dark: '#FF9B33' },
+  { token: '--exo-color-danger', role: '危险 / 报错校验', light: '#FF4E3A', dark: '#FF7363' },
+  { token: '--exo-surface-page', role: '移动端页面底色', light: '#F5F5F5', dark: '#111214' },
+  { token: '--exo-surface-card', role: '卡片与浮层表面', light: '#FFFFFF', dark: '#1B1D21' },
 ];
 
 export const ColorGuidelines: React.FC<{ onCopy: (text: string, label: string) => void }> = ({ onCopy }) => {
